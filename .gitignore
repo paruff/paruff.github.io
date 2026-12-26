@@ -1,0 +1,8 @@
+node_modules/
+public/
+quartz/.quartz-cache/
+tsconfig.tsbuildinfo
+npm-debug.log*
+.DS_Store
+.env
+.env.*

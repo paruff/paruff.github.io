@@ -180,3 +180,25 @@ article {
 		}
 	}
 }
+
+// keep the site name on one line in the narrow header row
+.page-title {
+	white-space: nowrap;
+	flex-shrink: 0;
+}
+
+@media all and (max-width: 420px) {
+	.page-title {
+		font-size: 1.35rem;
+	}
+}
+
+@media all and (max-width: 340px) {
+	.page-title {
+		font-size: 1.15rem;
+	}
+
+	.sidebar.left {
+		gap: 0.5rem !important;
+	}
+}

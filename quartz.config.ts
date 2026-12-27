@@ -11,9 +11,7 @@ const config: QuartzConfig = {
     pageTitle: "🪴 PAR Garden",
     enableSPA: true,
     enablePopovers: true,
-    analytics: {
-      provider: 'google', tagId: 'G-VD7MCBNBC4' 
-    },
+    analytics: null,
     locale: "en-US",
     baseUrl: "paruff.github.io",
     ignorePatterns: ["private", "templates", ".obsidian"],

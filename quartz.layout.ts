@@ -2,17 +2,6 @@ import { PageLayout, SharedLayout } from "./quartz/cfg"
 import * as Component from "./quartz/components"
 import { QuartzPluginData } from "./quartz/plugins/vfile"
 
-const includeInRecentNotes = (file: QuartzPluginData) => {
-  const slug = file.slug ?? ""
-  return (
-    slug !== "index" &&
-    slug !== "404" &&
-    slug !== "tags" &&
-    !slug.startsWith("tags/") &&
-    !slug.endsWith("/index")
-  )
-}
-
 // components shared across all pages
 export const sharedPageComponents: SharedLayout = {
   head: Component.Head(),
@@ -40,14 +29,6 @@ export const defaultContentPageLayout: PageLayout = {
     Component.MobileOnly(Component.Spacer()),
     Component.Search(),
     Component.Darkmode(),
-    Component.MobileOnly(
-      Component.RecentNotes({
-        title: "Recently Updated",
-        limit: 4,
-        showTags: false,
-        filter: includeInRecentNotes,
-      }),
-    ),
     Component.DesktopOnly(
       Component.Explorer({
         title: "Browse Notes",
@@ -56,14 +37,6 @@ export const defaultContentPageLayout: PageLayout = {
     ),
   ],
   right: [
-    Component.DesktopOnly(
-      Component.RecentNotes({
-        title: "Recently Updated",
-        limit: 8,
-        showTags: false,
-        filter: includeInRecentNotes,
-      }),
-    ),
     Component.DesktopOnly(Component.Graph()),
     Component.DesktopOnly(Component.TableOfContents()),
     Component.Backlinks(),
@@ -91,13 +64,5 @@ export const defaultListPageLayout: PageLayout = {
     ),
   ],
   right: [
-    Component.DesktopOnly(
-      Component.RecentNotes({
-        title: "Recently Updated",
-        limit: 10,
-        showTags: false,
-        filter: includeInRecentNotes,
-      }),
-    ),
   ],
 }

@@ -202,3 +202,25 @@ article {
 		gap: 0.5rem !important;
 	}
 }
+
+// phones: search is an icon button; the word stays for screen readers
+@media all and (max-width: 500px) {
+	.sidebar.left .search {
+		width: auto;
+		flex: 0 0 auto;
+		margin-left: auto;
+		padding: 0.4rem;
+
+		.search-button p {
+			position: absolute;
+			width: 1px;
+			height: 1px;
+			overflow: hidden;
+			clip-path: inset(50%);
+		}
+
+		.search-button svg {
+			margin: 0 0.4rem;
+		}
+	}
+}

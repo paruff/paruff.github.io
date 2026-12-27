@@ -223,7 +223,10 @@ async function renderGraph(container: string, fullSlug: FullSlug) {
     const best = leaders.get(root)
     if (!best || degree(n.id) > degree(best)) leaders.set(root, n.id)
   }
-  const named = new Set(leaders.values())
+  // pages with few or no links are not a group, so they stay unnamed until hovered
+  const size = new Map<SimpleSlug, number>()
+  for (const n of graphData.nodes) size.set(find(n.id), (size.get(find(n.id)) ?? 0) + 1)
+  const named = new Set([...leaders].filter(([root]) => size.get(root)! > 2).map(([, id]) => id))
   const isHub = (id: SimpleSlug) => named.has(id)
 
   // calculate color

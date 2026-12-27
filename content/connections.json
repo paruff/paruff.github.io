@@ -1,6 +1,34 @@
 {
  "links": [
   {
+   "bridge": true,
+   "reason": "People use up the slack they are given: safer brakes invite faster driving, and a longer deadline invites slower work.",
+   "source": "Risk-Homeostasis",
+   "target": "Parkinson's-Law",
+   "type": "same pattern"
+  },
+  {
+   "bridge": true,
+   "reason": "Drilling the one hard passage instead of the whole piece is the same move as fixing the slowest machine on the line.",
+   "source": "Deliberate-Practice",
+   "target": "Bottleneck-Identification",
+   "type": "same pattern"
+  },
+  {
+   "bridge": true,
+   "reason": "A checklist takes the remembering out of your head, while retrieval practice makes you do it so the memory gets stronger.",
+   "source": "Checklists-for-High-Stakes-Decisions",
+   "target": "Retrieval-Practice",
+   "type": "contrasts with"
+  },
+  {
+   "bridge": true,
+   "reason": "A traffic jam can form with nobody causing it, and a bad outcome between people can also happen with nobody meaning it.",
+   "source": "Emergence",
+   "target": "Hanlon's-Razor",
+   "type": "same pattern"
+  },
+  {
    "bridge": false,
    "reason": "",
    "source": "Abductive-Reasoning",

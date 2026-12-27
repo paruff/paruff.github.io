@@ -1,8 +1,6 @@
 ---
 title: "Chaos Theory"
 tags:
-  - "concept"
-  - "mental-model"
   - "systems"
 aliases:
   - "Model 45"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Chaos Theory
 
 **Definition.** Systems that are highly sensitive to initial conditions, making long-term prediction impossible even if the system is deterministic.
 

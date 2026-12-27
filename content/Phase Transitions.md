@@ -1,8 +1,6 @@
 ---
 title: "Phase Transitions"
 tags:
-  - "concept"
-  - "mental-model"
   - "systems"
 aliases:
   - "Model 44"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Phase Transitions
 
 **Definition.** Sudden shifts in system behavior when a critical threshold is crossed.
 

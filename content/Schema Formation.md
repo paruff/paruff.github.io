@@ -1,8 +1,6 @@
 ---
 title: "Schema Formation"
 tags:
-  - "concept"
-  - "mental-model"
   - "learning"
 aliases:
   - "Model 36"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Schema Formation
 
 **Definition.** Creating mental frameworks that organize and interpret information.
 

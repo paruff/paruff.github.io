@@ -1,8 +1,6 @@
 ---
 title: "Fragility - Antifragility"
 tags:
-  - "concept"
-  - "mental-model"
   - "risk"
 aliases:
   - "Model 72"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Fragility - Antifragility
 
 **Definition.** Fragile systems break under stress; robust systems resist stress; antifragile systems improve because of stress.
 

@@ -1,8 +1,6 @@
 ---
 title: "Scenario Planning"
 tags:
-  - "concept"
-  - "mental-model"
   - "decision-architecture"
 aliases:
   - "Model 79"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Scenario Planning
 
 **Definition.** Developing multiple plausible future scenarios to improve preparedness and adaptability.
 

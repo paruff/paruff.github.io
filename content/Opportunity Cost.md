@@ -1,8 +1,6 @@
 ---
 title: "Opportunity Cost"
 tags:
-  - "concept"
-  - "mental-model"
   - "economics"
 aliases:
   - "Model 14"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Opportunity Cost
 
 **Definition.** The value of the best alternative you give up when choosing something.
 

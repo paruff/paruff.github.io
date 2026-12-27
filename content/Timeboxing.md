@@ -1,8 +1,6 @@
 ---
 title: "Timeboxing"
 tags:
-  - "concept"
-  - "mental-model"
   - "productivity"
 aliases:
   - "Model 55"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Timeboxing
 
 **Definition.** Allocating a fixed, limited amount of time to a task and stopping when the time is up.
 

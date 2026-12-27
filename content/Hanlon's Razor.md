@@ -1,17 +1,11 @@
 ---
 title: "Hanlon's Razor"
-tags:
-  - "concept"
-  - "mental-model"
-  - "general"
 aliases:
   - "Model 07"
 created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Hanlon's Razor
 
 **Definition.** Never attribute to malice what can be explained by error or ignorance.
 

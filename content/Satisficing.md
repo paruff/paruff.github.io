@@ -1,8 +1,6 @@
 ---
 title: "Satisficing"
 tags:
-  - "concept"
-  - "mental-model"
   - "decision-architecture"
 aliases:
   - "Model 26"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Satisficing
 
 **Definition.** Choosing the first option that meets the minimum acceptable criteria instead of optimizing endlessly.
 

@@ -1,8 +1,6 @@
 ---
 title: "Coordination Costs"
 tags:
-  - "concept"
-  - "mental-model"
   - "organizational"
 aliases:
   - "Model 66"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Coordination Costs
 
 **Definition.** The time, effort, and resources required for people or systems to work together.
 

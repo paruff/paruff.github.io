@@ -1,8 +1,6 @@
 ---
 title: "Cognitive Load Theory"
 tags:
-  - "concept"
-  - "mental-model"
   - "cognition"
 aliases:
   - "Model 21"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Cognitive Load Theory
 
 **Definition.** Human working memory has limited capacity; overload reduces performance and clarity.
 

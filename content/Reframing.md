@@ -1,8 +1,6 @@
 ---
 title: "Reframing"
 tags:
-  - "concept"
-  - "mental-model"
   - "creativity"
 aliases:
   - "Model 86"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Reframing
 
 **Definition.** Changing the way a problem or situation is viewed to reveal new solutions.
 

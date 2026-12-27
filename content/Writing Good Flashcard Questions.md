@@ -1,11 +1,9 @@
 ---
 title: "Writing Good Flashcard Questions"
 tags:
-  - "topic"
   - "learning"
 draft: false
 ---
-# Writing Good Flashcard Questions
 
 *A card works when it asks one clear thing.*
 

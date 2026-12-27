@@ -1,8 +1,6 @@
 ---
 title: "Deliberate Practice"
 tags:
-  - "concept"
-  - "mental-model"
   - "learning"
 aliases:
   - "Model 40"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Deliberate Practice
 
 **Definition.** Focused, structured practice aimed at improving specific skills through feedback and iteration.
 

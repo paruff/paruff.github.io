@@ -1,8 +1,6 @@
 ---
 title: "Abstraction Ladders"
 tags:
-  - "concept"
-  - "mental-model"
   - "learning"
 aliases:
   - "Model 35"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Abstraction Ladders
 
 **Definition.** Moving up or down levels of abstraction to understand a concept more broadly or more concretely.
 

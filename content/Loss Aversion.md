@@ -1,8 +1,6 @@
 ---
 title: "Loss Aversion"
 tags:
-  - "concept"
-  - "mental-model"
   - "debiasing"
 aliases:
   - "Model 30"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Loss Aversion
 
 **Definition.** People feel losses more strongly than equivalent gains.
 

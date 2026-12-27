@@ -1,8 +1,6 @@
 ---
 title: "Safety Margins"
 tags:
-  - "concept"
-  - "mental-model"
   - "risk"
 aliases:
   - "Model 77"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Safety Margins
 
 **Definition.** Building extra capacity or buffer into a system to handle uncertainty or unexpected stress.
 

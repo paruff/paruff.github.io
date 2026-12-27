@@ -1,8 +1,6 @@
 ---
 title: "Trust Dynamics"
 tags:
-  - "concept"
-  - "mental-model"
   - "organizational"
 aliases:
   - "Model 63"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Trust Dynamics
 
 **Definition.** Trust reduces friction, lowers transaction costs, and enables cooperation; lack of trust increases monitoring and conflict.
 

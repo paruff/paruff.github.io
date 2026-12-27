@@ -1,8 +1,6 @@
 ---
 title: "Mental Simulation"
 tags:
-  - "concept"
-  - "mental-model"
   - "cognition"
 aliases:
   - "Model 23"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Mental Simulation
 
 **Definition.** Imagining a scenario step-by-step to predict outcomes and identify issues.
 

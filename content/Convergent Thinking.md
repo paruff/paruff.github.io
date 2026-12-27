@@ -1,8 +1,6 @@
 ---
 title: "Convergent Thinking"
 tags:
-  - "concept"
-  - "mental-model"
   - "creativity"
 aliases:
   - "Model 82"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Convergent Thinking
 
 **Definition.** Narrowing down ideas to identify the best or most feasible solution.
 

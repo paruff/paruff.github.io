@@ -1,8 +1,6 @@
 ---
 title: "Idea Sex"
 tags:
-  - "concept"
-  - "mental-model"
   - "creativity"
 aliases:
   - "Model 87"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Idea Sex
 
 **Definition.** Combining two or more ideas to create something new.
 

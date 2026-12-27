@@ -1,8 +1,6 @@
 ---
 title: "Parkinson's Law"
 tags:
-  - "concept"
-  - "mental-model"
   - "productivity"
 aliases:
   - "Model 52"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Parkinson's Law
 
 **Definition.** Work expands to fill the time available for its completion.
 

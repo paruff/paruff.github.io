@@ -1,8 +1,6 @@
 ---
 title: "Entropy"
 tags:
-  - "concept"
-  - "mental-model"
   - "systems"
 aliases:
   - "Model 50"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Entropy
 
 **Definition.** Systems naturally move toward disorder unless energy is applied to maintain structure.
 

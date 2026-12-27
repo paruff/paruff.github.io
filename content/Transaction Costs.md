@@ -1,8 +1,6 @@
 ---
 title: "Transaction Costs"
 tags:
-  - "concept"
-  - "mental-model"
   - "economics"
 aliases:
   - "Model 67"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Transaction Costs
 
 **Definition.** The costs associated with making an exchange — time, effort, negotiation, enforcement, etc.
 

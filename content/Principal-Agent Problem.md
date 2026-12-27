@@ -1,8 +1,6 @@
 ---
 title: "Principal-Agent Problem"
 tags:
-  - "concept"
-  - "mental-model"
   - "organizational"
 aliases:
   - "Model 62"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Principal-Agent Problem
 
 **Definition.** A conflict of interest between a principal (who wants something done) and an agent (who is hired to do it).
 

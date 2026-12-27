@@ -1,8 +1,6 @@
 ---
 title: "Reversibility Test"
 tags:
-  - "concept"
-  - "mental-model"
   - "decision-architecture"
 aliases:
   - "Model 99"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Reversibility Test
 
 **Definition.** Evaluating whether a decision is reversible or irreversible, and adjusting caution accordingly.
 

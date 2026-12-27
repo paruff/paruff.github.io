@@ -1,8 +1,6 @@
 ---
 title: "Feedback Loops"
 tags:
-  - "concept"
-  - "mental-model"
   - "systems"
 aliases:
   - "Model 09"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Feedback Loops
 
 **Definition.** Processes where outputs feed back into inputs.
 

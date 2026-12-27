@@ -1,8 +1,6 @@
 ---
 title: "Lateral Thinking"
 tags:
-  - "concept"
-  - "mental-model"
   - "creativity"
 aliases:
   - "Model 83"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Lateral Thinking
 
 **Definition.** Solving problems through indirect, creative, or non-traditional approaches.
 

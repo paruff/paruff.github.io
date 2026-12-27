@@ -1,8 +1,6 @@
 ---
 title: "Rubber Ducking"
 tags:
-  - "concept"
-  - "mental-model"
   - "learning"
 aliases:
   - "Model 37"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Rubber Ducking
 
 **Definition.** Explaining a problem out loud (or to an object) to clarify your thinking.
 

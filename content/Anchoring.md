@@ -1,8 +1,6 @@
 ---
 title: "Anchoring"
 tags:
-  - "concept"
-  - "mental-model"
   - "debiasing"
 aliases:
   - "Model 29"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Anchoring
 
 **Definition.** The tendency to rely too heavily on the first piece of information encountered.
 

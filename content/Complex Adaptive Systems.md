@@ -1,8 +1,6 @@
 ---
 title: "Complex Adaptive Systems"
 tags:
-  - "concept"
-  - "mental-model"
   - "systems"
 aliases:
   - "Model 47"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Complex Adaptive Systems
 
 **Definition.** Systems composed of interacting agents that adapt to each other and the environment.
 

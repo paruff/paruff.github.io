@@ -1,8 +1,6 @@
 ---
 title: "Prisoner's Dilemma"
 tags:
-  - "concept"
-  - "mental-model"
   - "economics"
 aliases:
   - "Model 17"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Prisoner's Dilemma
 
 **Definition.** A situation where cooperation yields the best outcome, but incentives push toward defection.
 

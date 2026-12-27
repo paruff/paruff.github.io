@@ -1,8 +1,6 @@
 ---
 title: "Abductive Reasoning"
 tags:
-  - "concept"
-  - "mental-model"
   - "meta-reasoning"
 aliases:
   - "Model 96"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Abductive Reasoning
 
 **Definition.** Inferring the most likely explanation from incomplete information (“inference to the best explanation”).
 

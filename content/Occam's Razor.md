@@ -1,17 +1,11 @@
 ---
 title: "Occam's Razor"
-tags:
-  - "concept"
-  - "mental-model"
-  - "general"
 aliases:
   - "Model 06"
 created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Occam's Razor
 
 **Definition.** Prefer the simplest explanation that fits the data.
 

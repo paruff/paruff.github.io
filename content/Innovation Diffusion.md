@@ -1,8 +1,6 @@
 ---
 title: "Innovation Diffusion"
 tags:
-  - "concept"
-  - "mental-model"
   - "creativity"
 aliases:
   - "Model 90"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Innovation Diffusion
 
 **Definition.** The process by which new ideas or technologies spread through a population.
 

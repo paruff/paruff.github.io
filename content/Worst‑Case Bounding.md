@@ -1,8 +1,6 @@
 ---
 title: "Worst‑Case Bounding"
 tags:
-  - "concept"
-  - "mental-model"
   - "risk"
 aliases:
   - "Model 78"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Worst‑Case Bounding
 
 **Definition.** Evaluating the worst possible outcome and ensuring it is survivable.
 

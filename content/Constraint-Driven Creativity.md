@@ -1,8 +1,6 @@
 ---
 title: "Constraint-Driven Creativity"
 tags:
-  - "concept"
-  - "mental-model"
   - "creativity"
 aliases:
   - "Model 84"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Constraint-Driven Creativity
 
 **Definition.** Using constraints as a source of creativity rather than a limitation.
 

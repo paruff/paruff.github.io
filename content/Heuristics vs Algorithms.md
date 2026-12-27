@@ -1,8 +1,6 @@
 ---
 title: "Heuristics vs Algorithms"
 tags:
-  - "concept"
-  - "mental-model"
   - "cognition"
 aliases:
   - "Model 25"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Heuristics vs Algorithms
 
 **Definition.** Heuristics are fast, intuitive rules of thumb; algorithms are step-by-step procedures.
 

@@ -1,11 +1,9 @@
 ---
 title: "Reading a Book in Passes"
 tags:
-  - "topic"
   - "learning"
 draft: false
 ---
-# Reading a Book in Passes
 
 *Look over a book quickly before you decide how deeply to read it.*
 

@@ -1,8 +1,6 @@
 ---
 title: "Serendipity Fields"
 tags:
-  - "concept"
-  - "mental-model"
   - "creativity"
 aliases:
   - "Model 88"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Serendipity Fields
 
 **Definition.** Creating environments where unexpected, beneficial discoveries are more likely to occur.
 

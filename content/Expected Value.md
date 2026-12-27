@@ -1,8 +1,6 @@
 ---
 title: "Expected Value"
 tags:
-  - "concept"
-  - "mental-model"
   - "calibration"
 aliases:
   - "Model 12"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Expected Value
 
 **Definition.** The weighted average of all possible outcomes, based on their probabilities.
 

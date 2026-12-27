@@ -1,8 +1,6 @@
 ---
 title: "Risk Homeostasis"
 tags:
-  - "concept"
-  - "mental-model"
   - "risk"
 aliases:
   - "Model 73"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Risk Homeostasis
 
 **Definition.** People adjust their behavior to maintain a constant level of perceived risk.
 

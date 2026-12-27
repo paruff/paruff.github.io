@@ -1,8 +1,6 @@
 ---
 title: "Emergence"
 tags:
-  - "concept"
-  - "mental-model"
   - "systems"
 aliases:
   - "Model 41"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Emergence
 
 **Definition.** Complex patterns or behaviors that arise from simple interactions between components, without central control.
 

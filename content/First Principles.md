@@ -1,17 +1,11 @@
 ---
 title: "First Principles"
-tags:
-  - "concept"
-  - "mental-model"
-  - "general"
 aliases:
   - "Model 01"
 created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# First Principles
 
 **Definition.** Break a problem down to its fundamental truths and reason upward from there.
 

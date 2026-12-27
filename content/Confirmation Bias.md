@@ -1,8 +1,6 @@
 ---
 title: "Confirmation Bias"
 tags:
-  - "concept"
-  - "mental-model"
   - "debiasing"
 aliases:
   - "Model 28"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Confirmation Bias
 
 **Definition.** The tendency to seek, interpret, and remember information that confirms existing beliefs.
 

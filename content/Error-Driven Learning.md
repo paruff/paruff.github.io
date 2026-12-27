@@ -1,8 +1,6 @@
 ---
 title: "Error-Driven Learning"
 tags:
-  - "concept"
-  - "mental-model"
   - "learning"
 aliases:
   - "Model 39"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Error-Driven Learning
 
 **Definition.** Improving performance by analyzing and correcting mistakes.
 

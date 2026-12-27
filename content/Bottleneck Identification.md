@@ -1,8 +1,6 @@
 ---
 title: "Bottleneck Identification"
 tags:
-  - "concept"
-  - "mental-model"
   - "productivity"
 aliases:
   - "Model 57"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Bottleneck Identification
 
 **Definition.** Finding the single step in a process that limits overall throughput.
 

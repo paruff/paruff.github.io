@@ -1,8 +1,6 @@
 ---
 title: "Law of Diminishing Returns"
 tags:
-  - "concept"
-  - "mental-model"
   - "economics"
 aliases:
   - "Model 53"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Law of Diminishing Returns
 
 **Definition.** After a certain point, each additional unit of input yields less additional output.
 

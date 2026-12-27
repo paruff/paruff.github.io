@@ -1,8 +1,6 @@
 ---
 title: "Spaced Repetition"
 tags:
-  - "concept"
-  - "mental-model"
   - "learning"
 aliases:
   - "Model 31"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Spaced Repetition
 
 *Review something at growing intervals, so it's still there when you need it.*
 

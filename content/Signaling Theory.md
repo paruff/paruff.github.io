@@ -1,8 +1,6 @@
 ---
 title: "Signaling Theory"
 tags:
-  - "concept"
-  - "mental-model"
   - "organizational"
 aliases:
   - "Model 65"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Signaling Theory
 
 **Definition.** Actions or attributes that convey information about someone’s qualities, intentions, or status.
 

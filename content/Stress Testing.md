@@ -1,8 +1,6 @@
 ---
 title: "Stress Testing"
 tags:
-  - "concept"
-  - "mental-model"
   - "risk"
 aliases:
   - "Model 76"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Stress Testing
 
 **Definition.** Evaluating how a system performs under extreme or abnormal conditions.
 

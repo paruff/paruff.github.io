@@ -1,8 +1,6 @@
 ---
 title: "Fermi Estimation"
 tags:
-  - "concept"
-  - "mental-model"
   - "cognition"
 aliases:
   - "Model 24"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Fermi Estimation
 
 **Definition.** Making quick, approximate calculations using rough assumptions to reach a reasonable estimate.
 

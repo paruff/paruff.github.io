@@ -1,8 +1,6 @@
 ---
 title: "Network Effects"
 tags:
-  - "concept"
-  - "mental-model"
   - "organizational"
 aliases:
   - "Model 70"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Network Effects
 
 **Definition.** A product or system becomes more valuable as more people use it.
 

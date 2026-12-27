@@ -1,8 +1,6 @@
 ---
 title: "Frame Control"
 tags:
-  - "concept"
-  - "mental-model"
   - "meta-reasoning"
 aliases:
   - "Model 95"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Frame Control
 
 **Definition.** Choosing or shaping the perspective from which a problem is viewed.
 

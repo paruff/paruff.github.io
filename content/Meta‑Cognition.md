@@ -1,8 +1,6 @@
 ---
 title: "Meta‑Cognition"
 tags:
-  - "concept"
-  - "mental-model"
   - "meta-reasoning"
 aliases:
   - "Model 91"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Meta‑Cognition
 
 **Definition.** Thinking about your own thinking — observing, evaluating, and adjusting your cognitive processes.
 

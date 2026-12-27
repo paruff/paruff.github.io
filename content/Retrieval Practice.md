@@ -1,11 +1,9 @@
 ---
 title: "Retrieval Practice"
 tags:
-  - "topic"
   - "learning"
 draft: false
 ---
-# Retrieval Practice
 
 *Pull an idea out of your memory instead of reading it again.*
 

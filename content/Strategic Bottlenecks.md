@@ -1,8 +1,6 @@
 ---
 title: "Strategic Bottlenecks"
 tags:
-  - "concept"
-  - "mental-model"
   - "decision-architecture"
 aliases:
   - "Model 19"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Strategic Bottlenecks
 
 **Definition.** A single constraint that limits strategic options or system performance.
 

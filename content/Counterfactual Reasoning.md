@@ -1,8 +1,6 @@
 ---
 title: "Counterfactual Reasoning"
 tags:
-  - "concept"
-  - "mental-model"
   - "meta-reasoning"
 aliases:
   - "Model 97"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Counterfactual Reasoning
 
 **Definition.** Thinking about what would happen if circumstances were different (“what if” scenarios).
 

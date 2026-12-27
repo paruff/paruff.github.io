@@ -1,8 +1,6 @@
 ---
 title: "Minimum Viable Action"
 tags:
-  - "concept"
-  - "mental-model"
   - "productivity"
 aliases:
   - "Model 59"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Minimum Viable Action
 
 **Definition.** The smallest action that meaningfully moves a project forward.
 

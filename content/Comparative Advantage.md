@@ -1,8 +1,6 @@
 ---
 title: "Comparative Advantage"
 tags:
-  - "concept"
-  - "mental-model"
   - "economics"
 aliases:
   - "Model 13"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Comparative Advantage
 
 **Definition.** Focus on tasks where you have the highest relative efficiency, not absolute efficiency.
 

@@ -1,8 +1,6 @@
 ---
 title: "Eisenhower Matrix"
 tags:
-  - "concept"
-  - "mental-model"
   - "productivity"
 aliases:
   - "Model 54"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Eisenhower Matrix
 
 **Definition.** A prioritization framework dividing tasks into four categories: Urgent+Important, Not Urgent+Important, Urgent+Not Important, Not Urgent+Not Important.
 

@@ -1,8 +1,6 @@
 ---
 title: "Systems Thinking"
 tags:
-  - "concept"
-  - "mental-model"
   - "systems"
 aliases:
   - "Model 08"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Systems Thinking
 
 **Definition.** Understand how components interact within a whole.
 

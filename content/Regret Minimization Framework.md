@@ -1,8 +1,6 @@
 ---
 title: "Regret Minimization Framework"
 tags:
-  - "concept"
-  - "mental-model"
   - "decision-architecture"
 aliases:
   - "Model 100"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Regret Minimization Framework
 
 **Definition.** Choosing the option that minimizes future regret, especially under uncertainty.
 

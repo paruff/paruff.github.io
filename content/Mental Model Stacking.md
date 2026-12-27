@@ -1,8 +1,6 @@
 ---
 title: "Mental Model Stacking"
 tags:
-  - "concept"
-  - "mental-model"
   - "meta-reasoning"
 aliases:
   - "Model 92"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Mental Model Stacking
 
 **Definition.** Combining multiple mental models to analyze a problem from different angles.
 

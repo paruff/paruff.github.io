@@ -1,8 +1,6 @@
 ---
 title: "Pre‑Mortem Analysis"
 tags:
-  - "concept"
-  - "mental-model"
   - "decision-architecture"
 aliases:
   - "Model 75"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Pre‑Mortem Analysis
 
 **Definition.** Imagining that a project has failed and working backward to identify the causes.
 

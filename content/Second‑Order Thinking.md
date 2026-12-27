@@ -1,17 +1,11 @@
 ---
 title: "Second‑Order Thinking"
-tags:
-  - "concept"
-  - "mental-model"
-  - "general"
 aliases:
   - "Model 03"
 created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Second‑Order Thinking
 
 **Definition.** Consider the consequences of consequences.
 

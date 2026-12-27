@@ -1,8 +1,6 @@
 ---
 title: "Interleaving"
 tags:
-  - "concept"
-  - "mental-model"
   - "learning"
 aliases:
   - "Model 32"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Interleaving
 
 **Definition.** Mixing different topics or skills during practice to improve learning and transfer.
 

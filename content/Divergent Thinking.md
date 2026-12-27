@@ -1,8 +1,6 @@
 ---
 title: "Divergent Thinking"
 tags:
-  - "concept"
-  - "mental-model"
   - "creativity"
 aliases:
   - "Model 81"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Divergent Thinking
 
 **Definition.** Generating many different ideas, possibilities, or solutions without evaluating them initially.
 

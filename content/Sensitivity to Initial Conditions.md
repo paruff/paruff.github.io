@@ -1,8 +1,6 @@
 ---
 title: "Sensitivity to Initial Conditions"
 tags:
-  - "concept"
-  - "mental-model"
   - "systems"
 aliases:
   - "Model 46"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Sensitivity to Initial Conditions
 
 **Definition.** Small differences at the start of a process can lead to dramatically different outcomes.
 

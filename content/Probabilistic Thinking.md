@@ -1,8 +1,6 @@
 ---
 title: "Probabilistic Thinking"
 tags:
-  - "concept"
-  - "mental-model"
   - "calibration"
 aliases:
   - "Model 04"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Probabilistic Thinking
 
 **Definition.** Reason in terms of likelihoods instead of certainties.
 

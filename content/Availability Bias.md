@@ -1,8 +1,6 @@
 ---
 title: "Availability Bias"
 tags:
-  - "concept"
-  - "mental-model"
   - "debiasing"
 aliases:
   - "Model 27"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Availability Bias
 
 **Definition.** Overestimating the importance of information that is recent, vivid, or easy to recall.
 

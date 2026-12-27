@@ -1,8 +1,6 @@
 ---
 title: "Game Theory Basics"
 tags:
-  - "concept"
-  - "mental-model"
   - "economics"
 aliases:
   - "Model 16"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Game Theory Basics
 
 **Definition.** Reasoning about decisions where outcomes depend on others’ choices.
 

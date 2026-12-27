@@ -1,8 +1,6 @@
 ---
 title: "Marginal Utility"
 tags:
-  - "concept"
-  - "mental-model"
   - "economics"
 aliases:
   - "Model 15"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Marginal Utility
 
 **Definition.** The additional benefit gained from one more unit of something.
 

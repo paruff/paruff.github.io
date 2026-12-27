@@ -1,8 +1,6 @@
 ---
 title: "Constraints Analysis"
 tags:
-  - "concept"
-  - "mental-model"
   - "decision-architecture"
 aliases:
   - "Model 10"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Constraints Analysis
 
 **Definition.** Identify the limiting factor that governs system performance.
 

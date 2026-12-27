@@ -1,8 +1,6 @@
 ---
 title: "Red Teaming"
 tags:
-  - "concept"
-  - "mental-model"
   - "decision-architecture"
 aliases:
   - "Model 74"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Red Teaming
 
 **Definition.** A structured process where an independent group challenges assumptions, plans, or systems to find weaknesses.
 

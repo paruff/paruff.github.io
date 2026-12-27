@@ -1,8 +1,6 @@
 ---
 title: "Pareto Principle (80/20 Rule)"
 tags:
-  - "concept"
-  - "mental-model"
   - "productivity"
 aliases:
   - "Model 51"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Pareto Principle (80/20 Rule)
 
 **Definition.** A small number of causes often produce a large share of the results — typically 20% of inputs drive 80% of outputs.
 

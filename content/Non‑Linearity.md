@@ -1,8 +1,6 @@
 ---
 title: "Non‑Linearity"
 tags:
-  - "concept"
-  - "mental-model"
   - "systems"
 aliases:
   - "Model 42"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Non‑Linearity
 
 **Definition.** A system where outputs are not proportional to inputs — small changes can produce huge effects, or vice versa.
 

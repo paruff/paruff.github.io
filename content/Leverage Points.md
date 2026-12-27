@@ -1,8 +1,6 @@
 ---
 title: "Leverage Points"
 tags:
-  - "concept"
-  - "mental-model"
   - "systems"
 aliases:
   - "Model 20"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Leverage Points
 
 **Definition.** Places in a system where small changes produce large effects.
 

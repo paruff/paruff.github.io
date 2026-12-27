@@ -1,8 +1,6 @@
 ---
 title: "Chunking"
 tags:
-  - "concept"
-  - "mental-model"
   - "cognition"
 aliases:
   - "Model 22"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Chunking
 
 **Definition.** Grouping information into meaningful units to improve memory and processing.
 

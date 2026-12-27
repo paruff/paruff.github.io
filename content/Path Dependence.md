@@ -1,8 +1,6 @@
 ---
 title: "Path Dependence"
 tags:
-  - "concept"
-  - "mental-model"
   - "systems"
 aliases:
   - "Model 43"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Path Dependence
 
 **Definition.** Current outcomes are heavily influenced by historical decisions, even if those decisions were arbitrary.
 

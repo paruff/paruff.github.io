@@ -1,17 +1,11 @@
 ---
 title: "Inversion"
-tags:
-  - "concept"
-  - "mental-model"
-  - "general"
 aliases:
   - "Model 02"
 created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Inversion
 
 **Definition.** Solve a problem by thinking about the opposite of what you want.
 

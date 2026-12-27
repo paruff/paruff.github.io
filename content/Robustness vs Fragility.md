@@ -1,8 +1,6 @@
 ---
 title: "Robustness vs Fragility"
 tags:
-  - "concept"
-  - "mental-model"
   - "risk"
 aliases:
   - "Model 49"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Robustness vs Fragility
 
 **Definition.** Robust systems withstand shocks; fragile systems break under stress.
 

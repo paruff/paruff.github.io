@@ -2,107 +2,27 @@
 title: "PAR Garden"
 ---
 
-- [[Abductive Reasoning]]
-- [[Abstraction Ladders]]
-- [[Adjacent Possible]]
-- [[Analogy Mapping]]
-- [[Anchoring]]
-- [[Assumption Surfacing]]
-- [[Availability Bias]]
-- [[Bayesian Updating]]
-- [[Black Swan Events]]
-- [[Bottleneck Identification]]
-- [[Chaos Theory]]
-- [[Checklists for High-Stakes Decisions]]
-- [[Chunking]]
-- [[Cognitive Load Theory]]
-- [[Comparative Advantage]]
-- [[Complex Adaptive Systems]]
-- [[Confirmation Bias]]
-- [[Constraint-Driven Creativity]]
-- [[Constraints Analysis]]
-- [[Constraints‑First Planning]]
-- [[Convergent Thinking]]
-- [[Coordination Costs]]
-- [[Counterfactual Reasoning]]
-- [[Cultural Drift]]
-- [[Deliberate Practice]]
-- [[Divergent Thinking]]
-- [[Eisenhower Matrix]]
-- [[Emergence]]
-- [[Entropy]]
-- [[Error Budgeting]]
-- [[Error-Driven Learning]]
-- [[Expected Value]]
-- [[Feedback Loops]]
-- [[Fermi Estimation]]
-- [[First Principles]]
-- [[Fragility - Antifragility]]
-- [[Frame Control]]
-- [[Game Theory Basics]]
-- [[Gradient of Certainty]]
-- [[Hanlon's Razor]]
-- [[Heuristics vs Algorithms]]
-- [[Idea Sex]]
-- [[Incentive Structures]]
-- [[Innovation Diffusion]]
-- [[Interleaving]]
-- [[Inversion]]
-- [[Kanban Flow]]
-- [[Knowledge Trees]]
-- [[Lateral Thinking]]
-- [[Law of Diminishing Returns]]
-- [[Leverage Points]]
-- [[Loss Aversion]]
-- [[Marginal Utility]]
-- [[Mental Model Stacking]]
-- [[Mental Simulation]]
-- [[Meta‑Cognition]]
-- [[Minimum Viable Action]]
-- [[Model Conflict Resolution]]
-- [[Nash Equilibrium]]
-- [[Network Effects]]
-- [[Non‑Linearity]]
-- [[OODA Loop]]
-- [[Occam's Razor]]
-- [[Opportunity Cost]]
-- [[Pareto Principle (80-20 Rule)]]
-- [[Parkinson's Law]]
-- [[Path Dependence]]
-- [[Phase Transitions]]
-- [[Power Laws]]
-- [[Pre‑Mortem Analysis]]
-- [[Principal-Agent Problem]]
-- [[Prisoner's Dilemma]]
-- [[Probabilistic Thinking]]
-- [[Red Teaming]]
-- [[Redundancy]]
-- [[Reframing]]
-- [[Regret Minimization Framework]]
-- [[Reversibility Test]]
-- [[Risk Homeostasis]]
-- [[Robustness vs Fragility]]
-- [[Rubber Ducking]]
-- [[Safety Margins]]
-- [[Satisficing]]
-- [[Scenario Planning]]
-- [[Schema Formation]]
-- [[Second‑Order Thinking]]
-- [[Sensitivity to Initial Conditions]]
-- [[Serendipity Fields]]
-- [[Signaling Theory]]
-- [[Social Proof]]
-- [[Spaced Repetition]]
-- [[Strategic Bottlenecks]]
-- [[Stress Testing]]
-- [[Systems Thinking]]
-- [[Teach-Back Method]]
-- [[Throughput Optimization]]
-- [[Timeboxing]]
-- [[Transaction Costs]]
-- [[Transfer Learning]]
-- [[Trust Dynamics]]
-- [[Worst‑Case Bounding]]
-- [[Reading a Book in Passes]]
-- [[Retrieval Practice]]
-- [[Writing Good Flashcard Questions]]
+*Things I'm learning, and how I use them.*
+
+## What brings you here?
+
+### Learn something and keep it
+- [[Spaced Repetition]]: review it before you forget it
+- [[Retrieval Practice]]: close the book and recall it
+- [[Reading a Book in Passes]]: get the shape before the detail
+
+### Make a hard decision
+- [[Inversion]]: ask what would make it fail
+- [[Pre‑Mortem Analysis]]: imagine it already went wrong
+- [[Reversibility Test]]: check whether you can undo it
+
+### Change something that's stuck
+- [[Leverage Points]]: find where a small change matters most
+- [[Feedback Loops]]: see what keeps it the way it is
+- [[Bottleneck Identification]]: fix the narrowest point first
+
+## From my own experience
+- [[Spaced Repetition]]: what my morning reviews taught me
+
+## Everything
+[[All Pages]]

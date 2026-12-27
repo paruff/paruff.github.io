@@ -1,8 +1,6 @@
 ---
 title: "Analogy Mapping"
 tags:
-  - "concept"
-  - "mental-model"
   - "creativity"
 aliases:
   - "Model 85"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Analogy Mapping
 
 **Definition.** Understanding a new concept by relating it to a familiar one.
 

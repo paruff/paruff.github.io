@@ -1,8 +1,6 @@
 ---
 title: "Model Conflict Resolution"
 tags:
-  - "concept"
-  - "mental-model"
   - "meta-reasoning"
 aliases:
   - "Model 93"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Model Conflict Resolution
 
 **Definition.** When different mental models suggest different conclusions, resolving the conflict to find the best path.
 

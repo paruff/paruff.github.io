@@ -1,8 +1,6 @@
 ---
 title: "Redundancy"
 tags:
-  - "concept"
-  - "mental-model"
   - "risk"
 aliases:
   - "Model 48"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Redundancy
 
 **Definition.** Having backups or duplicates to increase reliability and reduce risk.
 

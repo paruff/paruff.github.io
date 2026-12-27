@@ -1,8 +1,6 @@
 ---
 title: "Incentive Structures"
 tags:
-  - "concept"
-  - "mental-model"
   - "organizational"
 aliases:
   - "Model 61"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Incentive Structures
 
 **Definition.** People respond to incentives — and the structure of those incentives often determines behavior more than rules or intentions.
 

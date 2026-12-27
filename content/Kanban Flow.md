@@ -1,8 +1,6 @@
 ---
 title: "Kanban Flow"
 tags:
-  - "concept"
-  - "mental-model"
   - "productivity"
 aliases:
   - "Model 56"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Kanban Flow
 
 **Definition.** A visual workflow system that limits work-in-progress (WIP) to improve throughput and reduce bottlenecks.
 

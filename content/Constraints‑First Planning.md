@@ -1,8 +1,6 @@
 ---
 title: "Constraints‑First Planning"
 tags:
-  - "concept"
-  - "mental-model"
   - "decision-architecture"
 aliases:
   - "Model 60"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Constraints‑First Planning
 
 **Definition.** Designing a plan by identifying constraints first, then building solutions around them.
 

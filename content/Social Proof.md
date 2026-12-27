@@ -1,8 +1,6 @@
 ---
 title: "Social Proof"
 tags:
-  - "concept"
-  - "mental-model"
   - "organizational"
 aliases:
   - "Model 64"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Social Proof
 
 **Definition.** People tend to follow the behavior of others, especially in uncertain situations.
 

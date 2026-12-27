@@ -1,8 +1,6 @@
 ---
 title: "Nash Equilibrium"
 tags:
-  - "concept"
-  - "mental-model"
   - "economics"
 aliases:
   - "Model 18"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Nash Equilibrium
 
 **Definition.** A stable state where no player benefits from changing strategy unilaterally.
 

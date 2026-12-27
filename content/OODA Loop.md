@@ -1,8 +1,6 @@
 ---
 title: "OODA Loop"
 tags:
-  - "concept"
-  - "mental-model"
   - "decision-architecture"
 aliases:
   - "Model 11"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# OODA Loop
 
 **Definition.** A rapid decision cycle: Observe → Orient → Decide → Act.
 

@@ -1,8 +1,6 @@
 ---
 title: "Black Swan Events"
 tags:
-  - "concept"
-  - "mental-model"
   - "risk"
 aliases:
   - "Model 71"
@@ -10,8 +8,6 @@ created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Black Swan Events
 
 **Definition.** Rare, unpredictable events with massive impact that are only obvious in hindsight.
 

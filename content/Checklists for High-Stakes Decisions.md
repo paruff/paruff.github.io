@@ -1,15 +1,11 @@
 ---
 title: "Checklists for High-Stakes Decisions"
 tags:
-  - "concept"
-  - "mental-model"
   - "decision-architecture"
 created: "2026-09-14"
 updated: "2026-09-14"
 draft: false
 ---
-
-# Checklists for High-Stakes Decisions
 
 **Definition.** A checklist is a structured list of critical steps or checks designed to
 reduce omissions, cognitive biases, and errors in complex or high-stakes tasks.

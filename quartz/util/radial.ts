@@ -1,16 +1,29 @@
 // Who goes where on the radial map. No DOM here, so it can be tested on its own.
-export type Link = { source: string; target: string; type: string; reason: string; bridge: boolean }
+export type Link = {
+  source: string
+  target: string
+  type: string
+  reason: string
+  bridge: boolean
+}
 export type PageInfo = { title: string; domain: string; tags: string[] }
 export type Kind = "bridge" | "link" | "theme"
 export type Node = { slug: string; ring: 0 | 1 | 2; angle: number }
-export type Edge = { source: string; target: string; kind: Kind; type: string; reason: string }
+export type Edge = {
+  source: string
+  target: string
+  kind: Kind
+  type: string
+  reason: string
+}
 export type Show = Record<Kind, boolean>
 
 const RING1 = 12
 const RING2 = 24
 const THEMES = 5
 const COMMON = new Set(["concept", "mental-model"])
-const rank = (e: Edge) => (e.kind === "bridge" ? 0 : e.kind === "theme" ? 3 : e.type === "related" ? 2 : 1)
+const rank = (e: Edge) =>
+  e.kind === "bridge" ? 0 : e.kind === "theme" ? 3 : e.type === "related" ? 2 : 1
 
 export function layout(
   centre: string,
@@ -40,7 +53,13 @@ export function layout(
       const tag = pages[slug].tags.find((t) => !COMMON.has(t) && here.tags.includes(t))
       const shared = tag ?? (here.domain && pages[slug].domain === here.domain ? here.domain : "")
       if (shared) {
-        themes.push({ source: centre, target: slug, kind: "theme", type: "theme", reason: `both on ${shared}` })
+        themes.push({
+          source: centre,
+          target: slug,
+          kind: "theme",
+          type: "theme",
+          reason: `both on ${shared}`,
+        })
       }
     }
     first.push(...themes)
@@ -48,25 +67,30 @@ export function layout(
 
   const inner = first.slice(0, RING1)
   const seen = new Set([centre, ...first.map((e) => e.target)])
+  // each parent gets a slice of the circle, and no more children than fit in it
+  const room = Math.min(3, Math.floor(RING2 / (inner.length || 1)))
+  const slice = (2 * Math.PI) / (inner.length || 1)
+  const angle = (i: number) => slice * i - Math.PI / 2 // start at the top
   const outer: Edge[] = []
-  for (const parent of inner) {
-    for (const edge of sorted(around(parent.target))) {
-      if (outer.length < RING2 && !seen.has(edge.target)) {
-        seen.add(edge.target)
-        outer.push(edge)
-      }
-    }
-  }
+  const placed: Node[] = []
+  inner.forEach((parent, i) => {
+    const kids = sorted(around(parent.target))
+      .filter((e) => !seen.has(e.target))
+      .slice(0, room)
+    kids.forEach((edge, j) => {
+      seen.add(edge.target)
+      outer.push(edge)
+      const offset = ((j + 1) / (kids.length + 1) - 0.5) * Math.min(slice, (2 * Math.PI) / 3)
+      placed.push({ slug: edge.target, ring: 2, angle: angle(i) + offset })
+    })
+  })
 
-  const spread = (edges: Edge[], ring: 1 | 2): Node[] =>
-    edges.map((e, i) => ({
-      slug: e.target,
-      ring,
-      // start at the top; the outer ring is turned half a step so names do not stack
-      angle: (2 * Math.PI * (i + (ring === 2 ? 0.5 : 0))) / edges.length - Math.PI / 2,
-    }))
   return {
-    nodes: [{ slug: centre, ring: 0, angle: 0 }, ...spread(inner, 1), ...spread(outer, 2)],
+    nodes: [
+      { slug: centre, ring: 0, angle: 0 },
+      ...inner.map((e, i): Node => ({ slug: e.target, ring: 1, angle: angle(i) })),
+      ...placed,
+    ],
     edges: [...inner, ...outer],
     overflow: first.slice(RING1),
   }

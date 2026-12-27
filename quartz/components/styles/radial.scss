@@ -1,0 +1,135 @@
+.radial {
+  & > h3 {
+    font-size: 1rem;
+    margin: 0;
+  }
+
+  .radial-trail {
+    font-size: 0.85rem;
+    margin: 0.3rem 0;
+
+    &:empty {
+      display: none;
+    }
+
+    button {
+      background: none;
+      border: 0;
+      padding: 0.2rem 0;
+      font: inherit;
+      color: var(--secondary);
+      cursor: pointer;
+      text-decoration: underline;
+    }
+  }
+
+  .radial-switches {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.9rem;
+    font-size: 0.8rem;
+    margin: 0.3rem 0;
+
+    label {
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    input[type="checkbox"] {
+      position: static;
+      margin: 0;
+      transform: none;
+      appearance: auto;
+      width: 14px;
+      height: 14px;
+      accent-color: var(--secondary);
+    }
+  }
+
+  svg {
+    display: block;
+    overflow: visible;
+    font-family: var(--bodyFont);
+  }
+
+  .radial-edge {
+    stroke: var(--gray);
+    stroke-width: 1.2;
+
+    &.bridge {
+      stroke: var(--tertiary);
+      stroke-width: 2.5;
+    }
+
+    &.theme {
+      stroke: var(--gray);
+      stroke-width: 1;
+      stroke-dasharray: 3 4;
+      opacity: 0.55;
+    }
+  }
+
+  .radial-node {
+    cursor: pointer;
+    outline: none;
+
+    circle {
+      fill: var(--gray);
+    }
+
+    &.bridge circle {
+      fill: var(--tertiary);
+    }
+
+    &.theme circle {
+      fill: var(--light);
+      stroke: var(--gray);
+      stroke-width: 1.5;
+    }
+
+    &.centre circle {
+      fill: var(--secondary);
+    }
+
+    text {
+      font-size: 11px;
+      fill: var(--darkgray);
+      paint-order: stroke;
+      stroke: var(--light);
+      stroke-width: 3px;
+
+      &.quiet {
+        opacity: 0;
+      }
+    }
+
+    &.centre text {
+      font-weight: 700;
+      font-size: 12px;
+    }
+
+    &:hover text,
+    &:focus text {
+      opacity: 1;
+      fill: var(--dark);
+    }
+
+    &:focus-visible circle {
+      stroke: var(--dark);
+      stroke-width: 3;
+    }
+  }
+
+  .radial-why {
+    font-size: 0.85rem;
+    min-height: 2.6em;
+    margin: 0.3rem 0;
+  }
+
+  .radial-list {
+    font-size: 0.85rem;
+    margin: 0;
+    padding-left: 1.1rem;
+  }
+}

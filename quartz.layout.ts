@@ -30,11 +30,24 @@ export const defaultContentPageLayout: PageLayout = {
     Component.Darkmode(),
   ],
   right: [
-    Component.Graph({
-      // labels only fade in above 1 / opacityScale zoom
-      localGraph: { showTags: false, opacityScale: 3, linkDistance: 55, repelForce: 1.6 },
-      globalGraph: { showTags: false, opacityScale: 3, centerForce: 0.9, repelForce: 0.6 },
-    }),
+    Component.HomeOnly(
+      Component.Graph({
+        // labels only fade in above 1 / opacityScale zoom
+        localGraph: {
+          showTags: false,
+          opacityScale: 3,
+          linkDistance: 55,
+          repelForce: 1.6,
+        },
+        globalGraph: {
+          showTags: false,
+          opacityScale: 3,
+          centerForce: 0.9,
+          repelForce: 0.6,
+        },
+      }),
+    ),
+    Component.RadialMap(),
     Component.DesktopOnly(Component.TableOfContents()),
     Component.Backlinks(),
   ],
@@ -42,17 +55,12 @@ export const defaultContentPageLayout: PageLayout = {
 
 // components for pages that display lists of pages  (e.g. tags or folders)
 export const defaultListPageLayout: PageLayout = {
-  beforeBody: [
-    Component.Breadcrumbs(),
-    Component.ArticleTitle(),
-    Component.ContentMeta(),
-  ],
+  beforeBody: [Component.Breadcrumbs(), Component.ArticleTitle(), Component.ContentMeta()],
   left: [
     Component.PageTitle(),
     Component.MobileOnly(Component.Spacer()),
     Component.Search(),
     Component.Darkmode(),
   ],
-  right: [
-  ],
+  right: [],
 }

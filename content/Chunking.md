@@ -38,3 +38,9 @@ Breaking a 20-step process into 4 phases makes it easier to understand and execu
 
 - Chunk this information into meaningful groups.
 - Create a hierarchical structure for this content.
+
+## Related
+
+- [[Cognitive Load Theory]]
+- [[Mental Simulation]]
+- [[Fermi Estimation]]

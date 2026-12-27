@@ -38,3 +38,9 @@ Assuming demand will grow without questioning market saturation.
 
 - Surface all assumptions behind this plan.
 - Which assumptions are most fragile?
+
+## Related
+
+- [[Availability Bias]]
+- [[Confirmation Bias]]
+- [[Anchoring]]

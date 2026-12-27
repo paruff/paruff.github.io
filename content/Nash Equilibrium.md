@@ -36,3 +36,9 @@ Two gas stations matching each other’s prices.
 
 - Identify Nash equilibria in this scenario.
 - Which strategies are stable and why?
+
+## Related
+
+- [[Comparative Advantage]]
+- [[Opportunity Cost]]
+- [[Marginal Utility]]

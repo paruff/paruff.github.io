@@ -34,3 +34,9 @@ Heating increases temperature → thermostat reduces heating.
 ## Prompts
 
 - Identify feedback loops in this system.
+
+## Related
+
+- [[Systems Thinking]]
+- [[Leverage Points]]
+- [[Emergence]]

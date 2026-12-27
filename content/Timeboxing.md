@@ -37,3 +37,8 @@ Writing for 25 minutes (Pomodoro style) before taking a break.
 
 - Create timeboxes for this project.
 - What can be done in a 30-minute focused block?
+
+## Related
+
+- [[Parkinson's Law]]
+- [[Eisenhower Matrix]]

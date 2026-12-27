@@ -37,3 +37,9 @@ Messaging apps become more valuable as more friends join.
 
 - Identify network effects in this system.
 - How does value scale with adoption?
+
+## Related
+
+- [[Incentive Structures]]
+- [[Principal-Agent Problem]]
+- [[Trust Dynamics]]

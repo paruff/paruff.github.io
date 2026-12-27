@@ -37,3 +37,9 @@ Two companies deciding whether to lower prices.
 
 - Model this scenario using game theory.
 - What incentives shape each player’s strategy?
+
+## Related
+
+- [[Comparative Advantage]]
+- [[Opportunity Cost]]
+- [[Marginal Utility]]

@@ -37,3 +37,9 @@ Traffic jams can emerge even without accidents — small slowdowns ripple outwar
 
 - Identify emergent behaviors in this system.
 - Explain how local interactions create global patterns.
+
+## Related
+
+- [[Systems Thinking]]
+- [[Feedback Loops]]
+- [[Leverage Points]]

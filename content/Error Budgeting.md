@@ -37,3 +37,9 @@ A service with 99.9% uptime allows 0.1% downtime for experimentation.
 
 - Define an error budget for this system.
 - How should changes be paced based on error budget usage?
+
+## Related
+
+- [[Redundancy]]
+- [[Robustness vs Fragility]]
+- [[Black Swan Events]]

@@ -37,3 +37,9 @@ Practicing algebra, geometry, and probability in alternating sessions.
 
 - Design an interleaving schedule for these skills.
 - Mix these topics to improve learning transfer.
+
+## Related
+
+- [[Spaced Repetition]]
+- [[Transfer Learning]]
+- [[Knowledge Trees]]

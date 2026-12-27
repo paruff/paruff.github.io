@@ -38,3 +38,9 @@ Shareholders (principals) want long-term value; executives (agents) may optimize
 
 - Identify principal–agent conflicts in this situation.
 - How can incentives be aligned?
+
+## Related
+
+- [[Incentive Structures]]
+- [[Trust Dynamics]]
+- [[Social Proof]]

@@ -37,3 +37,9 @@ Instead of making a product cheaper, redesign it to eliminate costly components.
 
 - Apply lateral thinking to this problem.
 - Challenge assumptions and propose unconventional solutions.
+
+## Related
+
+- [[Divergent Thinking]]
+- [[Convergent Thinking]]
+- [[Constraint-Driven Creativity]]

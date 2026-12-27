@@ -38,3 +38,9 @@ A cybersecurity team simulating an attack to test defenses.
 
 - Perform a red-team analysis on this plan.
 - Identify assumptions that should be challenged.
+
+## Related
+
+- [[Constraints Analysis]]
+- [[OODA Loop]]
+- [[Strategic Bottlenecks]]

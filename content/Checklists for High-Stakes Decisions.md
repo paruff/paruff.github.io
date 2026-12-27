@@ -49,3 +49,9 @@ critical equipment before incision.
 - "Create a checklist for this high-stakes decision."
 - "What steps are too important to rely on memory alone?"
 - "Turn this process into a pre-flight style checklist."
+
+## Related
+
+- [[Pre‑Mortem Analysis]]
+- [[Red Teaming]]
+- [[OODA Loop]]

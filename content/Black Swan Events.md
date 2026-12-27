@@ -38,3 +38,9 @@ The 2008 financial crisis was a Black Swan for most institutions.
 
 - Identify potential Black Swan vulnerabilities.
 - How could this system fail catastrophically?
+
+## Related
+
+- [[Redundancy]]
+- [[Robustness vs Fragility]]
+- [[Fragility - Antifragility]]

@@ -37,3 +37,9 @@ Choosing the top 3 features from a list of 50 brainstormed ideas.
 
 - Evaluate and narrow these ideas to the best options.
 - Apply criteria to select the strongest solution.
+
+## Related
+
+- [[Divergent Thinking]]
+- [[Lateral Thinking]]
+- [[Constraint-Driven Creativity]]

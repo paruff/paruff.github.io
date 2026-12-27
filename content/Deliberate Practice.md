@@ -38,3 +38,9 @@ A musician practicing difficult passages repeatedly with feedback from a teacher
 
 - Design a deliberate practice plan for this skill.
 - Break this skill into components for targeted improvement.
+
+## Related
+
+- [[Spaced Repetition]]
+- [[Interleaving]]
+- [[Transfer Learning]]

@@ -37,3 +37,9 @@ Using second-order thinking + incentives + constraints analysis to design a poli
 
 - Apply multiple mental models to this problem.
 - Which models should be stacked here?
+
+## Related
+
+- [[Meta‑Cognition]]
+- [[Model Conflict Resolution]]
+- [[Frame Control]]

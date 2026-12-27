@@ -37,3 +37,9 @@ Planning a project around a fixed deadline and limited staff.
 
 - Identify constraints and design a plan around them.
 - Which constraints shape the solution space?
+
+## Related
+
+- [[Constraints Analysis]]
+- [[OODA Loop]]
+- [[Strategic Bottlenecks]]

@@ -36,3 +36,9 @@ Improving insulation yields outsized energy savings.
 
 - Identify leverage points in this system.
 - Where can small changes produce large improvements?
+
+## Related
+
+- [[Systems Thinking]]
+- [[Feedback Loops]]
+- [[Emergence]]

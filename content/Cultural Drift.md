@@ -37,3 +37,9 @@ A team slowly shifts from documentation-heavy to documentation-light practices.
 
 - Identify cultural drift in this organization.
 - How is behavior shifting over time?
+
+## Related
+
+- [[Incentive Structures]]
+- [[Principal-Agent Problem]]
+- [[Trust Dynamics]]

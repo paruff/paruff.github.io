@@ -38,3 +38,9 @@ Financial markets adapt as traders respond to each other’s strategies.
 
 - Analyze this as a complex adaptive system.
 - Identify adaptive behaviors among agents.
+
+## Related
+
+- [[Systems Thinking]]
+- [[Feedback Loops]]
+- [[Leverage Points]]

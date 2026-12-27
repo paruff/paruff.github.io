@@ -37,3 +37,9 @@ Explaining blockchain as a “distributed ledger” similar to a shared spreadsh
 
 - Create an analogy to explain this concept.
 - Map similarities between these two systems.
+
+## Related
+
+- [[Divergent Thinking]]
+- [[Convergent Thinking]]
+- [[Lateral Thinking]]

@@ -36,3 +36,9 @@ The first cup of coffee helps a lot; the fourth adds little benefit.
 
 - Analyze marginal utility of scaling this system.
 - Where do diminishing returns begin?
+
+## Related
+
+- [[Comparative Advantage]]
+- [[Opportunity Cost]]
+- [[Game Theory Basics]]

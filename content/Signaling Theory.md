@@ -38,3 +38,9 @@ A luxury brand signals quality through high prices and premium materials.
 
 - Analyze the signaling effects of this action.
 - What is being communicated implicitly?
+
+## Related
+
+- [[Incentive Structures]]
+- [[Principal-Agent Problem]]
+- [[Trust Dynamics]]

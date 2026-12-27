@@ -38,3 +38,9 @@ Bridges are designed to hold far more weight than expected.
 
 - Determine appropriate safety margins for this system.
 - Where is additional buffer needed?
+
+## Related
+
+- [[Redundancy]]
+- [[Robustness vs Fragility]]
+- [[Black Swan Events]]

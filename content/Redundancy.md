@@ -37,3 +37,9 @@ Airplanes have redundant engines, sensors, and control systems.
 
 - Identify where redundancy is needed.
 - Design a failover plan for this system.
+
+## Related
+
+- [[Robustness vs Fragility]]
+- [[Black Swan Events]]
+- [[Fragility - Antifragility]]

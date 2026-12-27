@@ -37,3 +37,9 @@ The invention of the smartphone enabled the adjacent possible of mobile apps.
 
 - Identify the adjacent possible for this system.
 - What is one step beyond the current state?
+
+## Related
+
+- [[Divergent Thinking]]
+- [[Convergent Thinking]]
+- [[Lateral Thinking]]

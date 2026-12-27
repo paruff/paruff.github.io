@@ -36,3 +36,9 @@ After hearing about a plane crash, people overestimate the danger of flying.
 
 - Identify availability bias in this reasoning.
 - Compare this perception with base rates.
+
+## Related
+
+- [[Confirmation Bias]]
+- [[Anchoring]]
+- [[Loss Aversion]]

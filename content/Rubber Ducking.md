@@ -37,3 +37,9 @@ A programmer explaining code to a rubber duck discovers the bug.
 
 - Walk through this problem step-by-step as if explaining it.
 - Perform a rubber-duck explanation of this issue.
+
+## Related
+
+- [[Spaced Repetition]]
+- [[Interleaving]]
+- [[Transfer Learning]]

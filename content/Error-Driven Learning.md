@@ -37,3 +37,9 @@ A chess player reviewing lost games to improve strategy.
 
 - Analyze errors in this process and propose corrections.
 - Turn these mistakes into learning steps.
+
+## Related
+
+- [[Spaced Repetition]]
+- [[Interleaving]]
+- [[Transfer Learning]]

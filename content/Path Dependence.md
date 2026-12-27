@@ -37,3 +37,9 @@ The QWERTY keyboard layout persists due to historical adoption, not optimal desi
 
 - Analyze path dependence in this system.
 - Which historical decisions constrain current options?
+
+## Related
+
+- [[Systems Thinking]]
+- [[Feedback Loops]]
+- [[Leverage Points]]

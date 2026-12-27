@@ -37,3 +37,9 @@ A business ensures it has enough cash to survive a 6-month revenue drop.
 
 - Define the worst-case scenario and ensure survivability.
 - What is the maximum acceptable downside?
+
+## Related
+
+- [[Redundancy]]
+- [[Robustness vs Fragility]]
+- [[Black Swan Events]]

@@ -37,3 +37,8 @@ A task that could be done in 1 hour takes 3 hours if that’s the time allotted.
 
 - Apply Parkinson’s Law to shorten this timeline.
 - What is the minimum viable time for this task?
+
+## Related
+
+- [[Eisenhower Matrix]]
+- [[Timeboxing]]

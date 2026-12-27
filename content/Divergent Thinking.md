@@ -37,3 +37,9 @@ Brainstorming 50 potential product features before selecting the best ones.
 
 - Generate a wide range of ideas without evaluating them.
 - List unconventional approaches to this problem.
+
+## Related
+
+- [[Convergent Thinking]]
+- [[Lateral Thinking]]
+- [[Constraint-Driven Creativity]]

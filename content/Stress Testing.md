@@ -38,3 +38,9 @@ Banks simulate economic crashes to test resilience.
 
 - Stress-test this system under extreme conditions.
 - Identify failure points under load.
+
+## Related
+
+- [[Redundancy]]
+- [[Robustness vs Fragility]]
+- [[Black Swan Events]]

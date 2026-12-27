@@ -34,3 +34,9 @@ Instead of asking “How do I improve my energy bill?”, ask: “What are the f
 
 - Break this down using first principles.
 - Identify hidden assumptions in this problem.
+
+## Related
+
+- [[Inversion]]
+- [[Second‑Order Thinking]]
+- [[Occam's Razor]]

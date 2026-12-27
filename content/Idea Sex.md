@@ -37,3 +37,9 @@ Smartphones = phone + camera + computer + internet + apps.
 
 - Combine these ideas to generate new possibilities.
 - What emerges when these concepts intersect?
+
+## Related
+
+- [[Divergent Thinking]]
+- [[Convergent Thinking]]
+- [[Lateral Thinking]]

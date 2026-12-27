@@ -36,3 +36,9 @@ People prefer avoiding a $100 loss over gaining $100, even though the values are
 
 - Identify loss aversion in this decision.
 - Reframe this choice to reduce loss-focused bias.
+
+## Related
+
+- [[Availability Bias]]
+- [[Confirmation Bias]]
+- [[Anchoring]]

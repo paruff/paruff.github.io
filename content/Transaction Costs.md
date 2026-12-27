@@ -37,3 +37,9 @@ Hiring a contractor may reduce transaction costs compared to managing an interna
 
 - Analyze transaction costs for this decision.
 - Should this be done internally or externally?
+
+## Related
+
+- [[Comparative Advantage]]
+- [[Opportunity Cost]]
+- [[Marginal Utility]]

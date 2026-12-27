@@ -32,3 +32,9 @@ A contractor didn’t reply — likely busy, not hostile.
 ## Prompts
 
 - Apply Hanlon’s Razor to interpret this situation.
+
+## Related
+
+- [[First Principles]]
+- [[Inversion]]
+- [[Second‑Order Thinking]]

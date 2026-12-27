@@ -32,3 +32,9 @@ Instead of “How do I make this system great?”, ask: “How could I make it t
 ## Prompts
 
 - Invert this problem and analyze failure modes.
+
+## Related
+
+- [[First Principles]]
+- [[Second‑Order Thinking]]
+- [[Occam's Razor]]

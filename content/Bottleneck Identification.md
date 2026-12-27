@@ -37,3 +37,8 @@ A manufacturing line where one machine is slower than all others.
 
 - Identify the bottleneck in this workflow.
 - Which step limits throughput?
+
+## Related
+
+- [[Parkinson's Law]]
+- [[Eisenhower Matrix]]

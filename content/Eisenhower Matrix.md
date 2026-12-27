@@ -36,3 +36,8 @@ Email notifications feel urgent but are often not important.
 
 - Sort these tasks using the Eisenhower Matrix.
 - Identify tasks that should be deleted or delegated.
+
+## Related
+
+- [[Parkinson's Law]]
+- [[Timeboxing]]

@@ -38,3 +38,9 @@ Starting a business may be risky, but not trying may cause more regret later.
 
 - Evaluate this decision using regret minimization.
 - Which option reduces long-term regret?
+
+## Related
+
+- [[Constraints Analysis]]
+- [[OODA Loop]]
+- [[Strategic Bottlenecks]]

@@ -37,3 +37,9 @@ Designing a product that must be manufactured with only two materials.
 
 - Use constraints as creative prompts.
 - Generate solutions within these limitations.
+
+## Related
+
+- [[Divergent Thinking]]
+- [[Convergent Thinking]]
+- [[Lateral Thinking]]

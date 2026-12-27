@@ -38,3 +38,9 @@ Sales teams paid only on revenue may ignore profitability.
 
 - Analyze the incentive structure driving this behavior.
 - Redesign incentives to align with desired outcomes.
+
+## Related
+
+- [[Principal-Agent Problem]]
+- [[Trust Dynamics]]
+- [[Social Proof]]

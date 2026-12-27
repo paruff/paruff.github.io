@@ -37,3 +37,8 @@ Instead of “write a book,” start with “write one paragraph.”
 
 - Identify the minimum viable action for this goal.
 - Break this project into smallest meaningful steps.
+
+## Related
+
+- [[Parkinson's Law]]
+- [[Eisenhower Matrix]]

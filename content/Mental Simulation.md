@@ -38,3 +38,9 @@ Simulating a product launch reveals bottlenecks in support and onboarding.
 
 - Simulate this scenario step-by-step.
 - Identify failure points through mental simulation.
+
+## Related
+
+- [[Cognitive Load Theory]]
+- [[Chunking]]
+- [[Fermi Estimation]]

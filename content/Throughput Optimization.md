@@ -37,3 +37,8 @@ Speeding up a non-bottleneck step does not improve total output.
 
 - Optimize throughput for this system.
 - Which changes improve overall flow?
+
+## Related
+
+- [[Parkinson's Law]]
+- [[Eisenhower Matrix]]

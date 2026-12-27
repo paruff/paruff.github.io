@@ -37,3 +37,9 @@ Before launching a product, the team imagines it flopped and identifies why.
 
 - Conduct a pre-mortem for this project.
 - List reasons this initiative might fail.
+
+## Related
+
+- [[Constraints Analysis]]
+- [[OODA Loop]]
+- [[Strategic Bottlenecks]]

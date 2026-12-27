@@ -37,3 +37,9 @@ A doctor recognizing symptoms as part of a known syndrome.
 
 - Create a schema for this domain.
 - Identify patterns that form a coherent framework.
+
+## Related
+
+- [[Spaced Repetition]]
+- [[Interleaving]]
+- [[Transfer Learning]]

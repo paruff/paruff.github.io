@@ -37,3 +37,9 @@ A team of 10 requires far more coordination than a team of 3.
 
 - Identify coordination costs in this workflow.
 - How can coordination overhead be reduced?
+
+## Related
+
+- [[Incentive Structures]]
+- [[Principal-Agent Problem]]
+- [[Trust Dynamics]]

@@ -32,3 +32,9 @@ Automating irrigation may increase water use unless paired with soil-moisture fe
 ## Prompts
 
 - Map first- and second-order effects of this decision.
+
+## Related
+
+- [[First Principles]]
+- [[Inversion]]
+- [[Occam's Razor]]

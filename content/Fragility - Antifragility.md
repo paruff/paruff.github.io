@@ -37,3 +37,9 @@ Muscles grow stronger when stressed — an antifragile system.
 
 - Assess fragility vs antifragility in this system.
 - How can this system benefit from stress?
+
+## Related
+
+- [[Redundancy]]
+- [[Robustness vs Fragility]]
+- [[Black Swan Events]]

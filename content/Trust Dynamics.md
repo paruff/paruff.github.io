@@ -38,3 +38,9 @@ Teams with high trust need fewer meetings and approvals.
 
 - Analyze trust dynamics in this relationship.
 - What actions would build trust here?
+
+## Related
+
+- [[Incentive Structures]]
+- [[Principal-Agent Problem]]
+- [[Social Proof]]

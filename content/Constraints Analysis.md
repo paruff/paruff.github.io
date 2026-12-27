@@ -34,3 +34,9 @@ A workflow is limited by a single slow API.
 ## Prompts
 
 - Identify the binding constraint in this workflow.
+
+## Related
+
+- [[OODA Loop]]
+- [[Strategic Bottlenecks]]
+- [[Satisficing]]

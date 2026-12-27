@@ -37,3 +37,9 @@ Occam’s Razor suggests a simple explanation; second-order thinking suggests de
 
 - Resolve conflicts between these mental models.
 - Which model should dominate and why?
+
+## Related
+
+- [[Meta‑Cognition]]
+- [[Mental Model Stacking]]
+- [[Frame Control]]

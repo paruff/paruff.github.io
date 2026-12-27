@@ -38,3 +38,9 @@ It reveals causal relationships and alternative paths.
 
 - Generate counterfactual scenarios.
 - How would outcomes change if this variable changed?
+
+## Related
+
+- [[Meta‑Cognition]]
+- [[Mental Model Stacking]]
+- [[Model Conflict Resolution]]

@@ -38,3 +38,9 @@ A first price offer sets expectations even if it’s unreasonable.
 
 - Identify anchors affecting this decision.
 - Re-estimate without using the initial anchor.
+
+## Related
+
+- [[Availability Bias]]
+- [[Confirmation Bias]]
+- [[Loss Aversion]]

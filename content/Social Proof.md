@@ -37,3 +37,9 @@ Restaurants with long lines attract more customers.
 
 - Identify social proof effects in this scenario.
 - How is group behavior influencing individual decisions?
+
+## Related
+
+- [[Incentive Structures]]
+- [[Principal-Agent Problem]]
+- [[Trust Dynamics]]

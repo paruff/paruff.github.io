@@ -37,3 +37,9 @@ Explaining a concept to a colleague to ensure you truly understand it.
 
 - Explain this concept as if teaching it to a beginner.
 - Perform a teach-back to test understanding.
+
+## Related
+
+- [[Spaced Repetition]]
+- [[Interleaving]]
+- [[Transfer Learning]]

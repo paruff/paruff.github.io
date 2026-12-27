@@ -37,3 +37,9 @@ A company adjusting pricing in response to competitor moves.
 
 - Run an OODA loop on this scenario.
 - Identify where this decision cycle is slow or stuck.
+
+## Related
+
+- [[Constraints Analysis]]
+- [[Strategic Bottlenecks]]
+- [[Satisficing]]

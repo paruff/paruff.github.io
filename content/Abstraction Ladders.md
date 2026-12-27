@@ -36,3 +36,9 @@ It helps you zoom in for detail or zoom out for context.
 
 - Move up and down the abstraction ladder for this concept.
 - Generalize and then concretize this idea.
+
+## Related
+
+- [[Spaced Repetition]]
+- [[Interleaving]]
+- [[Transfer Learning]]

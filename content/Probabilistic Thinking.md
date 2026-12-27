@@ -34,3 +34,9 @@ Reduces overconfidence and binary thinking.
 ## Prompts
 
 - Give a probabilistic breakdown of outcomes.
+
+## Related
+
+- [[Bayesian Updating]]
+- [[Expected Value]]
+- [[Gradient of Certainty]]

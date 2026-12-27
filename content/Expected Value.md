@@ -37,3 +37,9 @@ Choosing between two job offers with different salaries and bonus probabilities.
 
 - Calculate expected value for these options.
 - Compare choices using expected value.
+
+## Related
+
+- [[Probabilistic Thinking]]
+- [[Bayesian Updating]]
+- [[Gradient of Certainty]]

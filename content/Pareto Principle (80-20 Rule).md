@@ -37,3 +37,9 @@ It helps you focus on the highest-impact actions instead of spreading effort eve
 
 - Identify the 20% of tasks that produce 80% of results.
 - Rank these items by impact.
+
+## Related
+
+- [[Parkinson's Law]]
+- [[Eisenhower Matrix]]
+- [[Timeboxing]]

@@ -36,3 +36,9 @@ Two teams hoarding information instead of sharing.
 
 - Analyze this conflict as a Prisoner’s Dilemma.
 - How can incentives be redesigned to encourage cooperation?
+
+## Related
+
+- [[Comparative Advantage]]
+- [[Opportunity Cost]]
+- [[Marginal Utility]]

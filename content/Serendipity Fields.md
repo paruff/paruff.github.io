@@ -37,3 +37,9 @@ Cross-functional teams often generate unexpected breakthroughs.
 
 - Design a serendipity-rich environment for this project.
 - How can we increase chance insights?
+
+## Related
+
+- [[Divergent Thinking]]
+- [[Convergent Thinking]]
+- [[Lateral Thinking]]

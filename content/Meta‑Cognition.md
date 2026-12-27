@@ -38,3 +38,9 @@ Noticing that you’re anchoring on initial information and consciously correcti
 
 - Analyze the reasoning process used here.
 - Identify biases in this line of thinking.
+
+## Related
+
+- [[Mental Model Stacking]]
+- [[Model Conflict Resolution]]
+- [[Frame Control]]

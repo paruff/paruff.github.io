@@ -37,3 +37,9 @@ A company plans for high growth, moderate growth, and recession scenarios.
 
 - Create multiple scenarios for this decision.
 - Which strategy is robust across scenarios?
+
+## Related
+
+- [[Constraints Analysis]]
+- [[OODA Loop]]
+- [[Strategic Bottlenecks]]

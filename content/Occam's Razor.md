@@ -32,3 +32,9 @@ A sensor reading is off — likely calibration, not hardware failure.
 ## Prompts
 
 - Rank explanations by simplicity and plausibility.
+
+## Related
+
+- [[First Principles]]
+- [[Inversion]]
+- [[Second‑Order Thinking]]

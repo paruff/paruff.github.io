@@ -38,3 +38,9 @@ A few influencers drive most social media engagement.
 
 - Analyze whether this distribution follows a power law.
 - Identify the high-impact tail.
+
+## Related
+
+- [[Incentive Structures]]
+- [[Principal-Agent Problem]]
+- [[Trust Dynamics]]

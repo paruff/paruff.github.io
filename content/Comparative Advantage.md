@@ -36,3 +36,9 @@ Even if you’re good at everything, delegating or automating low-value tasks in
 
 - Identify comparative advantages in this workflow.
 - Which tasks should be delegated or automated?
+
+## Related
+
+- [[Opportunity Cost]]
+- [[Marginal Utility]]
+- [[Game Theory Basics]]

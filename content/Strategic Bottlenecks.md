@@ -36,3 +36,9 @@ A single supplier controlling a critical component.
 
 - Identify strategic bottlenecks in this plan.
 - What constraint limits future options?
+
+## Related
+
+- [[Constraints Analysis]]
+- [[OODA Loop]]
+- [[Satisficing]]

@@ -37,3 +37,9 @@ Estimating how many piano tuners are in a city by breaking the problem into smal
 
 - Perform a Fermi estimate for this question.
 - Give a rough calculation using reasonable assumptions.
+
+## Related
+
+- [[Cognitive Load Theory]]
+- [[Chunking]]
+- [[Mental Simulation]]

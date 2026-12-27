@@ -37,3 +37,9 @@ A supply chain with multiple suppliers is robust; one with a single supplier is 
 
 - Assess robustness vs fragility in this system.
 - Identify vulnerabilities and strengthen them.
+
+## Related
+
+- [[Redundancy]]
+- [[Black Swan Events]]
+- [[Fragility - Antifragility]]

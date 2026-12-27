@@ -37,3 +37,9 @@ A garden becomes overgrown without regular maintenance — entropy at work.
 
 - Identify entropy in this system.
 - What maintenance is required to prevent degradation?
+
+## Related
+
+- [[Systems Thinking]]
+- [[Feedback Loops]]
+- [[Leverage Points]]

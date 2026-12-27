@@ -37,3 +37,9 @@ Electric vehicles spreading from early adopters to mainstream consumers.
 
 - Analyze diffusion patterns for this innovation.
 - What barriers slow adoption?
+
+## Related
+
+- [[Divergent Thinking]]
+- [[Convergent Thinking]]
+- [[Lateral Thinking]]

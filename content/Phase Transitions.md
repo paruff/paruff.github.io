@@ -37,3 +37,9 @@ Water remains liquid until 0°C, then instantly becomes ice — a phase transiti
 
 - Identify potential phase transitions in this system.
 - Where might a small change trigger a large shift?
+
+## Related
+
+- [[Systems Thinking]]
+- [[Feedback Loops]]
+- [[Leverage Points]]

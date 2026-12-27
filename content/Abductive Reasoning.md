@@ -37,3 +37,9 @@ A strange noise in a car is most likely a loose belt, not a catastrophic engine 
 
 - Generate abductive explanations for this situation.
 - What is the most plausible explanation?
+
+## Related
+
+- [[Meta‑Cognition]]
+- [[Mental Model Stacking]]
+- [[Model Conflict Resolution]]

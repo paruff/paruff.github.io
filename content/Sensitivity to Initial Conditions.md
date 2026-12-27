@@ -37,3 +37,9 @@ A slight misalignment in a rocket’s trajectory can lead to missing the target 
 
 - Analyze sensitivity to initial conditions.
 - How do small changes affect long-term outcomes?
+
+## Related
+
+- [[Systems Thinking]]
+- [[Feedback Loops]]
+- [[Leverage Points]]

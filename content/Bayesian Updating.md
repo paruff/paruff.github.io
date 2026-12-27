@@ -34,3 +34,9 @@ If solar output is lower than expected, update your model of shading.
 ## Prompts
 
 - Update the prior belief given this new evidence.
+
+## Related
+
+- [[Probabilistic Thinking]]
+- [[Expected Value]]
+- [[Gradient of Certainty]]

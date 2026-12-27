@@ -37,3 +37,9 @@ Weather systems are chaotic — tiny changes can produce vastly different outcom
 
 - Explain chaotic dynamics in this system.
 - Provide short-term predictions with uncertainty ranges.
+
+## Related
+
+- [[Systems Thinking]]
+- [[Feedback Loops]]
+- [[Leverage Points]]

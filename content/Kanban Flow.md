@@ -37,3 +37,8 @@ A board with “To Do → Doing → Done” columns and WIP limits.
 
 - Design a Kanban flow for this process.
 - Identify WIP bottlenecks.
+
+## Related
+
+- [[Parkinson's Law]]
+- [[Eisenhower Matrix]]

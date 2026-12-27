@@ -38,3 +38,9 @@ Choosing a software tool is reversible; selling a company is not.
 
 - Is this decision reversible or irreversible?
 - How should caution change based on reversibility?
+
+## Related
+
+- [[Constraints Analysis]]
+- [[OODA Loop]]
+- [[Strategic Bottlenecks]]

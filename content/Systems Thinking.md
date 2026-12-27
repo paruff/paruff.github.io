@@ -34,3 +34,9 @@ Energy usage depends on weather, occupancy, insulation, and appliance cycles.
 ## Prompts
 
 - Map the system and identify leverage points.
+
+## Related
+
+- [[Feedback Loops]]
+- [[Leverage Points]]
+- [[Emergence]]

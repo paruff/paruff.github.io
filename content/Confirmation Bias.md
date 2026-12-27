@@ -38,3 +38,9 @@ A manager only noticing data that supports their preferred strategy.
 
 - Identify confirmation bias in this argument.
 - Provide disconfirming evidence.
+
+## Related
+
+- [[Availability Bias]]
+- [[Anchoring]]
+- [[Loss Aversion]]

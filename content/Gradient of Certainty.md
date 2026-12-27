@@ -37,3 +37,9 @@ It reduces overconfidence and encourages probabilistic thinking.
 
 - Assign confidence levels to these beliefs.
 - Express this reasoning with uncertainty.
+
+## Related
+
+- [[Probabilistic Thinking]]
+- [[Bayesian Updating]]
+- [[Expected Value]]

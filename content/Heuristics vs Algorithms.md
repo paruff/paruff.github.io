@@ -35,3 +35,9 @@ Using a heuristic to choose a restaurant; using an algorithm to calculate taxes.
 
 - Should this be solved with a heuristic or an algorithm?
 - Convert this heuristic into a repeatable algorithm.
+
+## Related
+
+- [[Cognitive Load Theory]]
+- [[Chunking]]
+- [[Mental Simulation]]

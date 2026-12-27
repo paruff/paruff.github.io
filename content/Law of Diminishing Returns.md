@@ -36,3 +36,9 @@ Studying for 10 hours yields less benefit per hour than the first 2 hours.
 
 - Identify diminishing returns in this process.
 - Where does additional effort stop being worthwhile?
+
+## Related
+
+- [[Comparative Advantage]]
+- [[Opportunity Cost]]
+- [[Marginal Utility]]

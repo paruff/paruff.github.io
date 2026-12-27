@@ -37,3 +37,9 @@ Using programming logic to understand mathematical proofs.
 
 - Identify transferable skills for this new domain.
 - Map prior knowledge to this problem.
+
+## Related
+
+- [[Spaced Repetition]]
+- [[Interleaving]]
+- [[Knowledge Trees]]

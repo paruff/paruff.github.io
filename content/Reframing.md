@@ -37,3 +37,9 @@ Reframing “How do we increase sales?” as “How do we increase customer valu
 
 - Reframe this problem from multiple perspectives.
 - Identify assumptions limiting the current frame.
+
+## Related
+
+- [[Divergent Thinking]]
+- [[Convergent Thinking]]
+- [[Lateral Thinking]]

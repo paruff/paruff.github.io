@@ -37,3 +37,9 @@ Picking the first apartment that meets your needs instead of comparing 50.
 
 - Define satisficing criteria for this decision.
 - Identify the first acceptable option.
+
+## Related
+
+- [[Constraints Analysis]]
+- [[OODA Loop]]
+- [[Strategic Bottlenecks]]

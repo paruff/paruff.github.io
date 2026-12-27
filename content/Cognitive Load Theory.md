@@ -38,3 +38,9 @@ A dashboard with 40 KPIs overwhelms users; grouping them into 5 categories reduc
 
 - Reduce cognitive load in this workflow.
 - Simplify this explanation without losing meaning.
+
+## Related
+
+- [[Chunking]]
+- [[Mental Simulation]]
+- [[Fermi Estimation]]

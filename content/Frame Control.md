@@ -38,3 +38,9 @@ Reframing “cost cutting” as “resource optimization.”
 
 - Identify and adjust the frame of this problem.
 - Propose alternative frames.
+
+## Related
+
+- [[Meta‑Cognition]]
+- [[Mental Model Stacking]]
+- [[Model Conflict Resolution]]

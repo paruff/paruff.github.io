@@ -21,11 +21,9 @@ body {
 @keyframes page-enter {
 	from {
 		opacity: 0;
-		transform: translateY(8px);
 	}
 	to {
 		opacity: 1;
-		transform: translateY(0);
 	}
 }
 
@@ -244,4 +242,24 @@ body[data-slug="index"] {
 // no box when the only backlinks are the home page and the full list
 .backlinks:not(:has(li a:not([href$="All-Pages"], [href$="/"]))) {
 	display: none !important;
+}
+
+// the map: no use on the front page or the full list; stacked below the text on narrow screens
+body[data-slug="All-Pages"] .graph {
+	display: none;
+}
+
+body[data-slug="index"] .graph .graph-outer {
+	height: 420px;
+
+  #graph-container {
+    height: 100%;
+  }
+}
+
+@media all and (max-width: 1510px) {
+	.page > #quartz-body > .sidebar.right {
+		flex-direction: column;
+		align-items: stretch;
+	}
 }

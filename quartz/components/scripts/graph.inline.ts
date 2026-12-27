@@ -5,6 +5,8 @@ import {
   Simulation,
   forceSimulation,
   forceManyBody,
+  forceX,
+  forceY,
   forceCenter,
   forceLink,
   forceCollide,
@@ -95,6 +97,9 @@ async function renderGraph(container: string, fullSlug: FullSlug) {
       v,
     ]),
   )
+  // the home page and the full list link to everything, so they say nothing on a map
+  data.delete("/" as SimpleSlug)
+  data.delete("All-Pages" as SimpleSlug)
   const links: SimpleLinkData[] = []
   const tags: SimpleSlug[] = []
   const validLinks = new Set(data.keys())
@@ -122,6 +127,14 @@ async function renderGraph(container: string, fullSlug: FullSlug) {
     }
   }
 
+  // the home page shows the whole garden rather than one page's neighbourhood
+  if (slug === "/") {
+    depth = -1
+    linkDistance = 30
+    repelForce = 0.5
+  }
+  const isLocal = depth >= 0
+  const isWhole = !isLocal // the home card and the full-screen map
   const neighbourhood = new Set<SimpleSlug>()
   const wl: (SimpleSlug | "__SENTINEL")[] = [slug, "__SENTINEL"]
   if (depth >= 0) {
@@ -171,6 +184,13 @@ async function renderGraph(container: string, fullSlug: FullSlug) {
   const width = graph.offsetWidth
   const height = Math.max(graph.offsetHeight, 250)
 
+  if (isWhole) {
+    // separate groups would drift apart, so pull them together to suit the box's shape
+    simulation
+      .force("x", forceX().strength(0.08))
+      .force("y", forceY().strength((0.08 * width) / height))
+  }
+
   // precompute style prop strings as pixi doesn't support css variables
   const cssVars = [
     "--secondary",
@@ -189,6 +209,22 @@ async function renderGraph(container: string, fullSlug: FullSlug) {
     },
     {} as Record<(typeof cssVars)[number], string>,
   )
+
+  // the full map names one page per group: the most connected one
+  const degree = (id: SimpleSlug) =>
+    graphData.links.filter((l) => l.source.id === id || l.target.id === id).length
+  const group = new Map(graphData.nodes.map((n) => [n.id, n.id]))
+  const find = (id: SimpleSlug): SimpleSlug =>
+    group.get(id) === id ? id : find(group.get(id)!)
+  for (const l of graphData.links) group.set(find(l.source.id), find(l.target.id))
+  const leaders = new Map<SimpleSlug, SimpleSlug>()
+  for (const n of graphData.nodes) {
+    const root = find(n.id)
+    const best = leaders.get(root)
+    if (!best || degree(n.id) > degree(best)) leaders.set(root, n.id)
+  }
+  const named = new Set(leaders.values())
+  const isHub = (id: SimpleSlug) => named.has(id)
 
   // calculate color
   const color = (d: NodeData) => {
@@ -375,7 +411,8 @@ async function renderGraph(container: string, fullSlug: FullSlug) {
       interactive: false,
       eventMode: "none",
       text: n.text,
-      alpha: 0,
+      // a neighbourhood map is small enough to name every page; the full map names its hubs
+      alpha: isLocal || isHub(nodeId) ? 1 : 0,
       anchor: { x: 0.5, y: 1.2 },
       style: {
         fontSize: fontSize * 15,
@@ -491,8 +528,9 @@ async function renderGraph(container: string, fullSlug: FullSlug) {
   }
 
   if (enableZoom) {
-    select<HTMLCanvasElement, NodeData>(app.canvas).call(
-      zoom<HTMLCanvasElement, NodeData>()
+    // taken here because `scale` is reused inside the zoom handler
+    const labelScale = (isWhole ? 1.3 : 1) / scale
+    const zoomBehaviour = zoom<HTMLCanvasElement, NodeData>()
         .extent([
           [0, 0],
           [width, height],
@@ -507,14 +545,36 @@ async function renderGraph(container: string, fullSlug: FullSlug) {
           const scale = transform.k * opacityScale
           let scaleOpacity = Math.max((scale - 1) / 3.75, 0)
           const activeNodes = nodeRenderData.filter((n) => n.active).flatMap((n) => n.label)
+          // keep names readable when the whole map has been shrunk to fit
+          const shrink = isWhole ? transform.k : Math.min(transform.k, 1)
+          for (const n of nodeRenderData) n.label.scale.set(labelScale / shrink)
 
-          for (const label of labelsContainer.children) {
-            if (!activeNodes.includes(label)) {
-              label.alpha = scaleOpacity
+          for (const n of nodeRenderData) {
+            if (!activeNodes.includes(n.label)) {
+              n.label.alpha = isLocal || isHub(n.simulationData.id) ? 1 : transform.k >= 1 && !isWhole ? scaleOpacity : 0
             }
           }
-        }),
-    )
+        })
+    select<HTMLCanvasElement, NodeData>(app.canvas).call(zoomBehaviour)
+
+    // once the layout has settled, shrink it if needed so the whole map is in view
+    setTimeout(() => {
+      const xs = graphData.nodes.map((n) => (n.x ?? 0) + width / 2)
+      const ys = graphData.nodes.map((n) => (n.y ?? 0) + height / 2)
+      const [x0, x1, y0, y1] = [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)]
+      // a whole-garden map may also enlarge a small layout to fill its space
+      const margin = width < 500 ? 100 : 160
+      const k = Math.min(
+        isWhole ? 2.5 : 1,
+        (width - margin) / (x1 - x0 || 1),
+        (height - 80) / (y1 - y0 || 1),
+      )
+      if (k === 1) return
+      const fit = zoomIdentity
+        .translate(width / 2 - (k * (x0 + x1)) / 2, height / 2 - (k * (y0 + y1)) / 2)
+        .scale(Math.max(k, 0.25))
+      select<HTMLCanvasElement, NodeData>(app.canvas).call(zoomBehaviour.transform, fit)
+    }, 2500)
   }
 
   function animate(time: number) {

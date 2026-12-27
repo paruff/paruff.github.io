@@ -30,6 +30,11 @@ export const defaultContentPageLayout: PageLayout = {
     Component.Darkmode(),
   ],
   right: [
+    Component.Graph({
+      // labels only fade in above 1 / opacityScale zoom
+      localGraph: { showTags: false, opacityScale: 3, linkDistance: 55, repelForce: 1.6 },
+      globalGraph: { showTags: false, opacityScale: 3, centerForce: 0.9, repelForce: 0.6 },
+    }),
     Component.DesktopOnly(Component.TableOfContents()),
     Component.Backlinks(),
   ],

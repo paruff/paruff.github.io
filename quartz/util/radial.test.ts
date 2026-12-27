@@ -94,7 +94,18 @@ describe("layout", () => {
     assert.deepStrictEqual(ring(layout("a", [], p), 1), [])
     const many = pages("a", ..."bcdefgh".split(""))
     Object.values(many).forEach((v) => (v.domain = "reasoning"))
+    Object.assign(many, pages(..."ijklmnopqrst".split("")))
     assert.strictEqual(ring(layout("a", [], many), 1).length, 5)
+  })
+
+  test("a subject or tag on most pages is no theme", () => {
+    const names = "abcdefgh".split("")
+    const p = pages(...names)
+    names.forEach((n) => (p[n] = page({ domain: "reasoning", tags: ["everywhere"] })))
+    p.a.tags = p.b.tags = ["everywhere", "rare"]
+    const r = layout("a", [], p)
+    assert.deepStrictEqual(ring(r, 1), ["b"])
+    assert.strictEqual(r.edges[0].reason, "both on rare")
   })
 
   test("switching a kind off removes its lines", () => {

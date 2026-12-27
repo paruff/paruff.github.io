@@ -47,6 +47,16 @@ export function layout(
   const sorted = (edges: Edge[]) =>
     edges.sort((a, b) => rank(a) - rank(b) || a.target.localeCompare(b.target))
 
+  // a subject or tag that most pages carry says nothing about any two of them
+  const count = new Map<string, number>()
+  for (const info of Object.values(pages)) {
+    for (const name of new Set([info.domain, ...info.tags])) {
+      count.set(name, (count.get(name) ?? 0) + 1)
+    }
+  }
+  const most = Math.max(Object.keys(pages).length / 2, 5)
+  const telling = (name: string) => !!name && !COMMON.has(name) && count.get(name)! <= most
+
   const first = sorted(around(centre))
   const here = pages[centre]
   if (here && show.theme) {
@@ -54,8 +64,9 @@ export function layout(
     const themes: Edge[] = []
     for (const slug of Object.keys(pages).sort()) {
       if (linked.has(slug) || themes.length === THEMES) continue
-      const tag = pages[slug].tags.find((t) => !COMMON.has(t) && here.tags.includes(t))
-      const shared = tag ?? (here.domain && pages[slug].domain === here.domain ? here.domain : "")
+      const tag = pages[slug].tags.find((t) => telling(t) && here.tags.includes(t))
+      const domain = pages[slug].domain === here.domain && telling(here.domain) ? here.domain : ""
+      const shared = tag ?? domain
       if (shared) {
         themes.push({
           source: centre,

@@ -224,3 +224,24 @@ article {
 		}
 	}
 }
+
+// front page: the header already names the site
+body[data-slug="index"] {
+	.article-title,
+	.content-meta,
+	.breadcrumb-container,
+	.backlinks {
+		display: none;
+	}
+}
+
+// every page is linked from the full list, so that backlink says nothing
+.backlinks li:has(> a[href$="All-Pages"]),
+.backlinks li:has(> a[href$="/"]) {
+	display: none;
+}
+
+// no box when the only backlinks are the home page and the full list
+.backlinks:not(:has(li a:not([href$="All-Pages"], [href$="/"]))) {
+	display: none !important;
+}

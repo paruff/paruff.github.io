@@ -9,12 +9,14 @@ export type Link = {
 export type PageInfo = { title: string; domain: string; tags: string[] }
 export type Kind = "bridge" | "link" | "theme"
 export type Node = { slug: string; ring: 0 | 1 | 2; angle: number }
+// `source` is always the end nearer the centre; `reversed` says the owner wrote it the other way
 export type Edge = {
   source: string
   target: string
   kind: Kind
   type: string
   reason: string
+  reversed?: boolean
 }
 export type Show = Record<Kind, boolean>
 
@@ -39,7 +41,9 @@ export function layout(
   const around = (from: string) =>
     direct
       .filter((e) => e.source === from || e.target === from)
-      .map((e) => (e.source === from ? e : { ...e, source: from, target: e.source }))
+      .map((e) =>
+        e.source === from ? e : { ...e, source: from, target: e.source, reversed: true },
+      )
   const sorted = (edges: Edge[]) =>
     edges.sort((a, b) => rank(a) - rank(b) || a.target.localeCompare(b.target))
 
@@ -94,4 +98,12 @@ export function layout(
     edges: [...inner, ...outer],
     overflow: first.slice(RING1),
   }
+}
+
+/** The connection in words, in the direction the owner wrote it. */
+export function claim(e: Edge, title: (slug: string) => string): string {
+  const [a, b] = e.reversed ? [e.target, e.source] : [e.source, e.target]
+  if (e.kind === "theme") return `${title(a)} and ${title(b)}, ${e.reason}`
+  if (e.type === "related") return `${title(a)} and ${title(b)}, listed as related`
+  return `${title(a)} ${e.type} ${title(b)}: ${e.reason}`
 }

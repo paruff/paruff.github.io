@@ -1,6 +1,6 @@
 import test, { describe } from "node:test"
 import assert from "node:assert"
-import { layout, Link, PageInfo } from "./radial"
+import { claim, layout, Link, PageInfo } from "./radial"
 
 const page = (over: Partial<PageInfo> = {}): PageInfo => ({
   title: "",
@@ -76,6 +76,15 @@ describe("layout", () => {
     assert.strictEqual(r.edges.filter((e) => e.source === "p").length, 3)
     for (const e of r.edges.filter((e) => e.source !== "a")) {
       assert.ok(Math.abs(angle(e.target) - angle(e.source)) <= Math.PI / 3, e.target)
+    }
+  })
+
+  test("a directed link reads the same way from either end", () => {
+    const links = [link("a", "b", "applies to")]
+    const title = (s: string) => s.toUpperCase()
+    for (const centre of ["a", "b"]) {
+      const edge = layout(centre, links, pages("a", "b")).edges[0]
+      assert.strictEqual(claim(edge, title), "A applies to B: why")
     }
   })
 

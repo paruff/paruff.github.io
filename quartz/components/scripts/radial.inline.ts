@@ -1,4 +1,4 @@
-import { layout, Edge, Kind, Link, Node, PageInfo, Show } from "../../util/radial"
+import { claim, layout, Edge, Kind, Link, Node, PageInfo, Show } from "../../util/radial"
 import { FullSlug, getFullSlug, pathToRoot } from "../../util/path"
 
 type Data = { pages: Record<string, PageInfo>; links: Link[] }
@@ -50,17 +50,18 @@ async function setup() {
   const why = box.querySelector<HTMLElement>(".radial-why")!
   const trailBox = box.querySelector<HTMLElement>(".radial-trail")!
   const show: Show = { link: true, bridge: true, theme: true }
+  // page changes can keep the same checkboxes, so start from what they show
+  for (const input of box.querySelectorAll<HTMLInputElement>("input[data-kind]")) {
+    show[input.dataset.kind as Kind] = input.checked
+  }
   const trail: string[] = [start]
 
   const href = (slug: string) => `${root}/${slug as FullSlug}`
   const title = (slug: string) => data.pages[slug].title
+  const sentence = (e: Edge) => claim(e, title)
+  // the list already names the other page, so only directed links need the whole sentence
   const describe = (e: Edge) =>
-    e.kind === "theme"
-      ? e.reason
-      : e.type === "related"
-        ? "listed as related"
-        : `${e.type}: ${e.reason}`
-  const sentence = (e: Edge) => `${title(e.source)} and ${title(e.target)}, ${describe(e)}`
+    e.kind === "theme" ? e.reason : e.type === "related" ? "listed as related" : sentence(e)
 
   function go(slug: string) {
     const at = trail.indexOf(slug)

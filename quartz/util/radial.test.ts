@@ -1,0 +1,64 @@
+import test, { describe } from "node:test"
+import assert from "node:assert"
+import { layout, Link, PageInfo } from "./radial"
+
+const page = (over: Partial<PageInfo> = {}): PageInfo => ({ title: "", domain: "", tags: [], ...over })
+const pages = (...names: string[]) => Object.fromEntries(names.map((n) => [n, page()]))
+const link = (source: string, target: string, type = "builds on", bridge = false): Link => ({
+  source,
+  target,
+  type,
+  reason: "why",
+  bridge,
+})
+const ring = (r: ReturnType<typeof layout>, n: number) => r.nodes.filter((x) => x.ring === n).map((x) => x.slug)
+
+describe("layout", () => {
+  test("an unconnected centre stands alone", () => {
+    const r = layout("a", [], pages("a", "b"))
+    assert.deepStrictEqual(r.nodes.map((n) => n.slug), ["a"])
+    assert.deepStrictEqual(r.edges, [])
+  })
+
+  test("a hub shows 12 and lists the rest", () => {
+    const names = Array.from({ length: 30 }, (_, i) => "n" + String(i).padStart(2, "0"))
+    const r = layout("hub", names.map((n) => link("hub", n)), pages("hub", ...names))
+    assert.strictEqual(ring(r, 1).length, 12)
+    assert.strictEqual(r.overflow.length, 18)
+  })
+
+  test("order is bridges, accepted links, note lists, then themes", () => {
+    const p = pages("a", "b", "c", "d", "e")
+    p.a.tags = p.b.tags = ["x"]
+    const links = [link("c", "a", "related"), link("a", "d"), link("a", "e", "applies to", true)]
+    const r = layout("a", links, p)
+    assert.deepStrictEqual(ring(r, 1), ["e", "d", "c", "b"])
+    assert.deepStrictEqual(r.edges.map((e) => e.kind), ["bridge", "link", "link", "theme"])
+  })
+
+  test("a first-ring page never repeats in the second ring", () => {
+    const r = layout("a", [link("a", "b"), link("a", "c"), link("b", "c"), link("b", "d"), link("c", "d")], pages("a", "b", "c", "d"))
+    assert.deepStrictEqual(ring(r, 1), ["b", "c"])
+    assert.deepStrictEqual(ring(r, 2), ["d"])
+  })
+
+  test("themes come from shared tags or domain, never common tags, at most five", () => {
+    const p = pages("a", "b", "c")
+    p.a.tags = p.b.tags = ["concept", "mental-model"]
+    assert.deepStrictEqual(ring(layout("a", [], p), 1), [])
+    const many = pages("a", ..."bcdefgh".split(""))
+    Object.values(many).forEach((v) => (v.domain = "reasoning"))
+    assert.strictEqual(ring(layout("a", [], many), 1).length, 5)
+  })
+
+  test("switching a kind off removes its lines", () => {
+    const p = pages("a", "b", "c")
+    p.a.domain = p.c.domain = "d"
+    const r = layout("a", [link("a", "b")], p, { link: false, bridge: true, theme: true })
+    assert.deepStrictEqual(ring(r, 1), ["c"])
+  })
+
+  test("a link to a page that is not listed is ignored", () => {
+    assert.strictEqual(layout("a", [link("a", "gone")], pages("a")).nodes.length, 1)
+  })
+})
